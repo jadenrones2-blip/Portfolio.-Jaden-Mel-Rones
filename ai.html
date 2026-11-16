@@ -1,19 +1,37 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="How Jaden Rones builds AI workflows, ships internal tools, and teaches teams to use AI." name="description"/><title>How I Work With AI · Jaden Rones</title><link href="style.css" rel="stylesheet"/><link href="ai.css" rel="stylesheet"/><script>document.documentElement.classList.add('js')</script></head>
-<body class="ai"><div class="wrap"><nav class="nav" aria-label="Primary"><a class="logo" href="index.html">Jaden Rones</a><div class="links"><a href="work.html">Work</a><a href="about.html">About</a><a href="toolkit.html">Toolkit</a><a href="index.html#contact">Contact</a></div></nav>
-<main>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Jaden Rones: AI Product Lab. Knowledge agents, documentation workflows, human review and teaching colleagues to use AI." name="description"/><title>AI Product Lab · Jaden Rones</title><link href="ai.css" rel="stylesheet"/><link href="v2.css" rel="stylesheet"/><script>document.documentElement.classList.add('js')</script></head>
+<body class="v2 ai">
+<a class="v2-skip" href="#main">Skip to content</a>
+<header class="v2-nav"><a class="v2-name" href="index.html">Jaden Rones</a><nav aria-label="Primary"><a href="work.html">Work</a><a href="ai.html" aria-current="page">AI Lab</a><a href="about.html">About</a><a href="toolkit.html">Toolkit</a><a href="#contact">Contact</a></nav></header>
+<main id="main">
 
-<header class="av-hero">
-  <h1 data-rv>How I work with AI</h1>
-  <p data-rv>I learn new AI tools, build workflows my team can reuse, and help the people around me use them with confidence.</p>
+<header class="cs-hero">
+  <span class="v2-label">AI Product Lab</span>
+  <h1>I find useful jobs for AI, <em>and help people trust the output.</em></h1>
+  <p class="cs-deck">I don’t just experiment with AI. I look for places it can help, build the workflow, check what it produces, and teach the people around me to use it.</p>
+  <dl class="cs-meta">
+    <div><dt>Built</dt><dd>2 knowledge agents, a PRD-writing skill</dd></div>
+    <div><dt>Used</dt><dd>~50 people used one agent</dd></div>
+    <div><dt>Taught</dt><dd>~10 colleagues, two teams</dd></div>
+    <div><dt>Where</dt><dd>LPL Financial, and on my own</dd></div>
+  </dl>
+  <div class="ai-legend"><span><i class="v2-tag real">Real</i>A project I built or ran</span><span><i class="v2-tag illus">Fictional</i>A demo with made-up data</span></div>
 </header>
 
-<section class="av-ch" aria-labelledby="ch1">
-  <div class="av-copy" data-rv>
-    <span class="av-num">01 · <span class="ai-s ai-s-built">Built</span></span>
-    <h2 id="ch1">An agent people actually used</h2>
-    <p>My team spent a lot of time searching for process information. I built two knowledge agents so colleagues could just ask. One reached about 50 active internal users.</p>
-    <ul class="av-keys"><li>Knowledge agents</li><li>Source-backed answers</li><li>Says when it doesn’t know</li></ul>
+<nav class="cs-stepbar" aria-label="Sections" data-stepbar>
+  <ol style="grid-template-columns:repeat(4,minmax(0,1fr))">
+    <li><a href="#built"><span>01</span>Built</a></li>
+    <li><a href="#evaluated"><span>02</span>Evaluated</a></li>
+    <li><a href="#adopted"><span>03</span>Adopted</a></li>
+    <li><a href="#experimenting"><span>04</span>Experimenting</a></li>
+  </ol>
+</nav>
+
+<section class="cs-step" id="built" aria-labelledby="built-h">
+  <div class="cs-step-h">
+    <span class="n">01 · Built <i class="v2-tag real" style="margin-left:8px">Real project</i></span>
+    <h2 id="built-h">A knowledge agent people actually used.</h2>
+    <div class="cs-body"><p>My team spent a lot of time searching for process information. I built two knowledge agents so colleagues could just ask. One was used by approximately 50 people.</p><p>The design goal was trust: every answer points to its source, and the agent says so when it doesn’t know.</p></div>
   </div>
   <div class="av-art" data-rv>
     <article class="spec" data-stepper data-count="4">
@@ -27,14 +45,11 @@
     </article>
     <p class="av-fine">Fictional reconstruction. No internal data or screens.</p>
   </div>
+
 </section>
 
-<section class="av-ch av-ch-wide" aria-labelledby="ch2">
-  <div class="av-copy av-copy-c" data-rv>
-    <span class="av-num">02 · <span class="ai-s ai-s-built">Built</span></span>
-    <h2 id="ch2">From a Jira ticket to a reviewed draft</h2>
-    <p>I built reusable Cursor skills, including a PRD writer, on top of our existing Jira integration. Click through one feature.</p>
-  </div>
+<section class="cs-sec" aria-labelledby="prd-h">
+  <div class="ai-sec-h"><span class="n">01 · Built <i class="v2-tag real" style="margin-left:8px">Real workflow</i> <i class="v2-tag illus" style="margin-left:4px">Fictional ticket</i></span><h2 id="prd-h">From a Jira ticket to a reviewed draft.</h2><p style="font-size:17px">I built reusable Cursor skills, including a PRD writer, on top of our existing Jira integration. Click through one feature.</p></div>
   <div class="jd av-jd" data-stepper data-rv>
     <div class="jd-rail">
       <ol class="nodes">
@@ -92,37 +107,80 @@ rules     Use only the context provided
       <p class="av-fine">Fictional feature. Illustrative reconstruction.</p>
     </div>
   </div>
+
 </section>
 
-<section class="av-ch" aria-labelledby="ch3">
-  <div class="av-copy" data-rv>
-    <span class="av-num">03 · <span class="ai-s ai-s-used">Taught</span></span>
-    <h2 id="ch3">Then I taught my team</h2>
+<section class="cs-sec" id="evaluated" aria-labelledby="eval-h" style="scroll-margin-top:64px">
+  <div class="ai-sec-h"><span class="n">02 · Evaluated</span><h2 id="eval-h">The draft is the start. Review is the job.</h2><p style="font-size:17px">Every workflow I build has a person in the loop. Click a step to see what happens there.</p></div>
+  <div data-tgroup>
+    <div class="ai-loop" role="group" aria-label="Workflow steps">
+      <button type="button" data-show="ctx"><span>01</span>Context</button>
+      <button type="button" data-show="draft"><span>02</span>AI draft</button>
+      <button type="button" data-show="review" class="human"><span>03 · Human</span>Review</button>
+      <button type="button" data-show="revised"><span>04</span>Revised</button>
+      <button type="button" data-show="team"><span>05</span>Team use</button>
+    </div>
+    <div class="ai-loop-view" data-view="ctx" aria-live="polite"><b>Give it only what it should use.</b><p>The ticket, linked stories, design notes and a template. Nothing it would have to guess.</p></div>
+    <div class="ai-loop-view" data-view="draft"><b>A first draft, fast.</b><p>Structured the same way every time, so it’s easy to compare and check.</p></div>
+    <div class="ai-loop-view" data-view="review"><b>I check it before anyone else sees it.</b><p>Does it match the source? Is anything invented? Can an engineer test it? Is anything sensitive in it? Try it below.</p></div>
+    <div class="ai-loop-view" data-view="revised"><b>Fix it, and keep the open questions visible.</b><p>Unsupported claims become questions for the team rather than requirements.</p></div>
+    <div class="ai-loop-view" data-view="team"><b>Something the team can react to.</b><p>The reviewed draft goes to engineers and design as a starting point, not a final answer.</p></div>
+  </div>
+
+  <div class="rv" data-review>
+    <div class="rv-doc">
+      <div class="cs-art-bar"><span>Draft PRD · Saved filters</span><i class="v2-tag illus">Fictional</i></div>
+      <ol>
+        <li><button type="button" data-line data-why="It comes straight from the ticket: users rebuild the same filters every visit."><small>Problem</small><span>Users rebuild the same filter set every time they open the activity page.</span><i aria-hidden="true"></i></button></li>
+        <li><button type="button" data-line data-why="A clear user, need and reason. Engineers and design can work from this."><small>User story</small><span>As a user, I want to save a filter set so I can return to the same view quickly.</span><i aria-hidden="true"></i></button></li>
+        <li><button type="button" data-line data-issue="Invented decision." data-why="The ticket never mentions a limit. The model filled the gap with an assumption, and it reads like a decision the team made."><small>Requirement</small><span>Users can save an unlimited number of filter sets.</span><i aria-hidden="true"></i></button></li>
+        <li><button type="button" data-line data-issue="Not testable." data-why="“Feel fast” can’t be verified. An engineer has no way to know when this is done."><small>Acceptance</small><span>Saved filters should feel fast.</span><i aria-hidden="true"></i></button></li>
+      </ol>
+    </div>
+    <div class="rv-side">
+      <div class="rv-count"><span data-found>0 of 2 found</span><button type="button" data-reset>Reset</button></div>
+      <div class="rv-fb" aria-live="polite" data-fb><p>Two lines in this draft have problems. Pick a line to check it.</p></div>
+      <div class="rv-rev" data-revised hidden>
+        <span class="v2-label" style="color:#3D6B4F">Revised</span>
+        <dl>
+          <div><dt>Open question</dt><dd>Is there a limit on saved filters per user? Not in the ticket. Confirm with design.</dd></div>
+          <div><dt>Acceptance</dt><dd>Applying a saved filter returns the same results as building the filter by hand.</dd></div>
+        </dl>
+      </div>
+    </div>
+  </div>
+
+  <div class="ai-principles">
+    <div><b>Sources</b><p>Answers should point to where they came from.</p></div>
+    <div><b>Uncertainty</b><p>“I don’t know” is a better answer than a confident guess.</p></div>
+    <div><b>Correctness</b><p>I check output against the source before I use it.</p></div>
+    <div><b>Oversight</b><p>A person decides what gets sent, shipped or shared.</p></div>
+  </div>
+</section>
+
+<section class="cs-sec cs-two" id="adopted" aria-labelledby="adopt-h" style="scroll-margin-top:64px">
+  <div style="display:grid;gap:14px;align-content:start"><span class="n" style="font:400 13px var(--mono);color:var(--sand-ink)">03 · Adopted <i class="v2-tag real" style="margin-left:8px">Real</i></span><h2 id="adopt-h">Then I taught my team.</h2></div>
+  <div class="cs-body">
     <p>A lot of this was new to people. I ran hands-on sessions for about 10 colleagues across two teams, starting from the work they already did.</p>
+    <div class="cs-figs" style="margin-top:8px">
+      <div><span class="v2-tag real">Agent</span><strong>~50</strong><p>People who used one of my knowledge agents.</p></div>
+      <div><span class="v2-tag real">Training</span><strong>~10</strong><p>Colleagues in hands-on sessions. A separate group.</p></div>
+    </div>
+    <ul class="ai-topics" aria-label="What I taught">
+      <li><b>Jira + Cursor</b><span>Draft from real tickets</span></li>
+      <li><b>Figma MCP</b><span>Bring designs into the workflow</span></li>
+      <li><b>MCP integrations</b><span>Connect AI to other tools</span></li>
+      <li><b>Context</b><span>What to give a model, and when</span></li>
+      <li><b>Model selection</b><span>Right model for the task</span></li>
+      <li><b>Prompting</b><span>Goals, constraints, format</span></li>
+      <li><b>Reusable skills</b><span>No more blank prompts</span></li>
+      <li><b>Review</b><span>Check everything first</span></li>
+    </ul>
   </div>
-  <ul class="av-topics" data-rv>
-    <li><b>Jira + Cursor</b><span>Draft from real tickets</span></li>
-    <li><b>Figma MCP</b><span>Bring designs into the workflow</span></li>
-    <li><b>MCP integrations</b><span>Connect AI to other tools</span></li>
-    <li><b>Context</b><span>What to give a model, and when to summarize</span></li>
-    <li><b>Model selection</b><span>Right model for the task</span></li>
-    <li><b>Prompting</b><span>Clear goals, constraints, format</span></li>
-    <li><b>Reusable skills</b><span>No more blank prompts</span></li>
-    <li><b>Review</b><span>Check everything before using it</span></li>
-  </ul>
 </section>
 
-<figure class="av-quote" data-rv>
-  <blockquote>“You took every challenge and opportunity given and handled all with so much grace and professionalism.”</blockquote>
-  <figcaption>Ana Reyes · LPL Financial</figcaption>
-</figure>
-
-<section class="av-ch av-ch-wide" aria-labelledby="ch4">
-  <div class="av-copy av-copy-c" data-rv>
-    <span class="av-num">04 · Outside work</span>
-    <h2 id="ch4">My own systems</h2>
-    <p>How I use AI to learn, plan, and stay organized. Pick one to try it.</p>
-  </div>
+<section class="cs-sec" id="experimenting" aria-labelledby="exp-h" style="scroll-margin-top:64px">
+  <div class="ai-sec-h"><span class="n">04 · Experimenting <i class="v2-tag illus" style="margin-left:8px">Fictional examples</i></span><h2 id="exp-h">My own systems.</h2><p style="font-size:17px">How I use AI to learn, plan and stay organized. The workflows are real; every message, contact and task shown is made up.</p></div>
   <div class="ai-explorer av-sys" data-tabs data-rv>
     <div class="ai-tabs" role="tablist" aria-label="Personal and Women in Technology workflows">
       <button role="tab" id="t1" aria-controls="tp1" aria-selected="true">Learning briefings</button>
@@ -263,31 +321,17 @@ rules     Use only the context provided
       </div>
     </div>
   </div>
+
 </section>
 
-<section class="av-ch av-ch-wide" aria-labelledby="ch5">
-  <div class="av-copy av-copy-c" data-rv>
-    <span class="av-num">05</span>
-    <h2 id="ch5">How I approach a new workflow</h2>
-  </div>
-  <ol class="av-steps" data-rv>
-    <li><b>Problem</b><span>Know the goal first</span></li>
-    <li><b>Context</b><span>Give it what it needs</span></li>
-    <li><b>Tools</b><span>Pick what fits</span></li>
-    <li><b>Steps</b><span>Break it down</span></li>
-    <li><b>Review</b><span>Check the output</span></li>
-    <li><b>Iterate</b><span>Improve the workflow</span></li>
-  </ol>
+<section class="cs-sec cs-two" aria-label="Tools and what’s next">
+  <div style="display:grid;gap:8px;align-content:start"><span class="v2-label">Tools</span><p style="font-size:17px">Cursor · Claude · Claude Code · ChatGPT · Microsoft Copilot · GitHub Copilot · MCP · Jira · Figma</p></div>
+  <div style="display:grid;gap:8px;align-content:start"><span class="v2-label">Learning next</span><p style="font-size:17px">Advanced Claude Code, AI orchestration, and building my own agents.</p><a class="v2-link" href="toolkit.html" style="justify-self:start;margin-top:8px">Full toolkit <span aria-hidden="true">→</span></a></div>
 </section>
 
-<section class="av-end" aria-label="Tools and what’s next" data-rv>
-  <div><span class="av-num">Tools</span><p>Cursor · Claude · Claude Code · ChatGPT · Microsoft Copilot · GitHub Copilot · MCP · Jira · Figma</p></div>
-  <div><span class="av-num">Learning next</span><p>Advanced Claude Code, AI orchestration, and building my own agents.</p></div>
-  <a class="ai-link" href="toolkit.html">See my full toolkit →</a>
-</section>
-
+<nav class="cs-next" aria-label="Next"><a href="unicircle.html"><span>Next</span><b>UniCircle →</b></a><a href="lpl.html"><span>Previous</span><b>LPL Financial</b></a></nav>
 </main>
-<footer class="foot"><span>© 2026 Jaden Rones · <a href="mailto:jrones@ucsd.edu">jrones@ucsd.edu</a> · <a href="https://github.com/jadenrones2-blip" rel="noopener noreferrer" target="_blank">GitHub ↗</a></span><span class="foot-links"><a href="work.html">Work</a><a href="about.html">About</a><a href="toolkit.html">Toolkit</a><a href="ai.html">AI</a></span></footer>
-</div>
+<footer class="v2-plain-foot" id="contact"><span>© 2026 Jaden Rones · <a href="mailto:jrones@ucsd.edu">jrones@ucsd.edu</a> · <a href="tel:+18582547704">858-254-7704</a> · <a href="https://github.com/jadenrones2-blip" rel="noopener noreferrer" target="_blank">GitHub ↗</a></span><nav aria-label="Footer"><a href="work.html">Work</a><a href="ai.html">AI Lab</a><a href="about.html">About</a><a href="toolkit.html">Toolkit</a></nav></footer>
 <script src="ai.js"></script>
-<script src="motion.js"></script></body></html>
+<script src="v2.js"></script>
+</body></html>

@@ -1,0 +1,31 @@
+/* Bridges older pages (style.css / case.css / home.css) into the v2 system */
+body.v2b{--ocean:#163D55;--glass-ink:#4E7383;--ivory:#F5F2EC;--sand-ink:#8A5A3C;--char:#252B30;--line:#163D551f;
+--serif:'Instrument Serif',Georgia,serif;--sans:'Hanken Grotesk',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,monospace;--gut:clamp(20px,4.5vw,64px);--max:1320px;--mute:#5E6A72;--text:#3A434A;
+--ink:#163D55;--navy:#163D55;--sea:#4E7383;--green:#4E7383;--paper:#F5F2EC;--muted:#5E6A72;--lime:#E4ECEF;--spray:#EDF2F4;
+--coral:#A9714F;--coral-soft:#EFE3D8;--glass:#DCE6EA;--glass-deep:#7D9FAE;--sand:#EDE5DA;
+background:#F5F2EC!important;color:#252B30;font-family:var(--sans);-webkit-font-smoothing:antialiased}
+body.v2b .wrap{width:auto;max-width:var(--max);padding:0 var(--gut)}
+body.v2b h1,body.v2b h2,body.v2b h3{font-family:var(--serif)!important;font-weight:400!important;letter-spacing:-.01em!important;color:var(--ocean)}
+body.v2b h1{line-height:.98}
+body.v2b h2,body.v2b h3{line-height:1.05}
+body.v2b h1 em,body.v2b h2 em,body.v2b h3 em{font-family:var(--serif)!important;color:var(--glass-ink)!important;letter-spacing:-.01em!important}
+body.v2b h4{font-family:var(--sans);font-weight:600;letter-spacing:0;color:var(--ocean)}
+body.v2b p,body.v2b li,body.v2b dd{color:var(--text)}
+body.v2b .eyebrow,body.v2b .pj-label{font-family:var(--sans);font-weight:500;letter-spacing:.14em;color:var(--glass-ink)}
+body.v2b a:focus-visible,body.v2b button:focus-visible,body.v2b summary:focus-visible{outline:2px solid var(--ocean);outline-offset:4px}
+body.v2b .button{border-radius:0;border-color:var(--ocean);color:var(--ocean);font-family:var(--sans);font-weight:600}
+body.v2b .button.dark{background:var(--ocean);color:#fff}
+body.v2b .case-tags span,body.v2b .tag{border-radius:0}
+body.v2b .panel,body.v2b .callout,body.v2b .case-question{border-radius:0}
+body.v2b blockquote{font-family:var(--serif)!important}
+body.v2b .v2-nav a{text-decoration:none}
+
+/* font normalisation (generated) */
+body.v2b .hero h1 em,body.v2b .quote p,body.v2b .signature-line,body.v2b .testimonial-quote,body.v2b .testimonial-note p,body.v2b .glimpse-symbol,body.v2b .recommendation-interior p,body.v2b .home-v18 h2 em,body.v2b .editorial-hero h1 em,body.v2b .hero-statement,body.v2b .work-arrow,body.v2b .home-v18 .hero-statement,body.v2b .case-question strong,body.v2b /* Wordmark,body.v2b matches homepage */
+.nav .logo,body.v2b .pj-figs strong,body.v2b .pj-lesson,body.v2b .pj-bar b,body.v2b .pj-cohort b,body.v2b .pj-matrix tbody th,body.v2b .hc-statement,body.v2b .hc-head h2 em,body.v2b .hc-panel strong,body.v2b .hc-contact h2 em,body.v2b .hc-contact-links a,body.v2b .jr-intro h1 em,body.v2b .jr-why h2 em,body.v2b .jr-intro p,body.v2b .jr-degree,body.v2b .jr-body p:first-child,body.v2b .jr-lessons h2 em,body.v2b .jr-lesson-list p,body.v2b .about-v2 h2 em,body.v2b .about-v2 h1 em,body.v2b .about-v2 h3 em,body.v2b .ab-hero p,body.v2b .ab-proud blockquote,body.v2b .ab-quote-grid blockquote,body.v2b .about-v2 .ab-story-close,body.v2b .hc-teaser h2 em,body.v2b .ab2-story p.lead,body.v2b .ab2-photo p,body.v2b .ab2-quotes blockquote,body.v2b .ab2-end p,body.v2b .ab3-quotes blockquote,body.v2b /* About v4: serif headings + lessons accordion (about.html only) */
+.about-v2 .ab3-text h1,body.v2b .about-v2 .ab3-text h2,body.v2b .about-v2 .ab4-learn h2,body.v2b .ab4-item summary,body.v2b .bm-num,body.v2b .about-v2 .bm h3,body.v2b .about-v2 .ab5-head h1,body.v2b .ab5-story .ab5-lede,body.v2b .vd-sub,body.v2b .vd-split .vd-lead,body.v2b .vd-close p,body.v2b .vd-ex-name{font-family:var(--serif)!important;font-weight:400!important;letter-spacing:-.005em!important}
+body.v2b .logo,body.v2b .project .top,body.v2b .quote p,body.v2b .stat strong,body.v2b .kit-entry-copy strong,body.v2b .kit-accordion summary strong,body.v2b .outcomes-grid strong,body.v2b .hc-hero h1,body.v2b .hc-head h2,body.v2b .hc-row h3,body.v2b .hc-outside h2,body.v2b .hc-end h2,body.v2b .hc-contact h2,body.v2b .hc-card h3,body.v2b .jr-intro h1,body.v2b .jr-edu h2,body.v2b .jr-why h2,body.v2b .jr-steps strong,body.v2b .jr-lessons h2,body.v2b .ab-hero h1,body.v2b .ab-story-head h2,body.v2b .ab-steps h3,body.v2b .ab-proud h2,body.v2b .ab-outside-head h2,body.v2b .ab-tiles h3,body.v2b .ab-kit h3,body.v2b .ab-principle h3,body.v2b .ab-block strong,body.v2b .hc-teaser h2,body.v2b .hc-logo-strip b,body.v2b .about-v2 .ab2-hero h1,body.v2b .ab2-row h2,body.v2b .about-v2 .ab3-text h1,body.v2b .about-v2 .ab3-text h2,body.v2b .ab3-words summary,body.v2b .vd-figure{font-family:var(--sans)!important;letter-spacing:-.01em!important}
+body.v2b .pj-figs > div,body.v2b .stat,body.v2b .metric{border-radius:0!important}
+body.v2b.v2b.v2b h1,body.v2b.v2b.v2b h2,body.v2b.v2b.v2b h3,body.v2b.v2b.v2b .pj-figs strong,body.v2b.v2b.v2b .stat strong{font-family:var(--serif)!important;font-weight:400!important;letter-spacing:-.01em!important}
+body.v2b.v2b.v2b .pj-figs strong{font-size:clamp(36px,4vw,52px);color:var(--ocean)}
+body.v2b.v2b.v2b .ab5-lede{font-size:clamp(22px,2.2vw,28px);line-height:1.35}
