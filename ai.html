@@ -1,33 +1,20 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Jaden Rones: AI Product Lab. Knowledge agents, documentation workflows, human review and teaching colleagues to use AI." name="description"/><title>AI Product Lab · Jaden Rones</title><link href="ai.css" rel="stylesheet"/><link href="v2.css" rel="stylesheet"/><script>document.documentElement.classList.add('js')</script></head>
-<body class="v2 ai">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Jaden Rones: AI Product Lab. Knowledge agents, documentation workflows, human review and teaching colleagues to use AI." name="description"/><title>AI Product Lab · Jaden Rones</title><link href="ai.css" rel="stylesheet"/><link href="v2.css" rel="stylesheet"/><script>document.documentElement.classList.add('js')</script><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=Newsreader:wght@400&amp;display=swap" rel="stylesheet"/><link href="fx.css" rel="stylesheet"/><link href="cover.css" rel="stylesheet"/></head>
+<body class="v2 ai fx">
 <a class="v2-skip" href="#main">Skip to content</a>
-<header class="v2-nav"><a class="v2-name" href="index.html">Jaden Rones</a><nav aria-label="Primary"><a href="work.html">Work</a><a href="ai.html" aria-current="page">AI Lab</a><a href="about.html">About</a><a href="toolkit.html">Toolkit</a><a href="#contact">Contact</a></nav></header>
-<main id="main">
-
-<header class="cs-hero">
+<header class="v2-nav"><a class="v2-name" href="index.html">Jaden Rones</a><nav aria-label="Primary"><a href="work.html">Work</a><a href="ai.html" aria-current="page">AI Lab</a><a href="about.html">About</a><a class="nav-cv" href="assets/Jaden-Rones-Resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="#contact">Contact</a></nav></header>
+<main id="main"><header class="cs-hero">
   <span class="v2-label">AI Product Lab</span>
   <h1>I find useful jobs for AI, <em>and help people trust the output.</em></h1>
-  <p class="cs-deck">I don’t just experiment with AI. I look for places it can help, build the workflow, check what it produces, and teach the people around me to use it.</p>
+  <p class="cs-deck">I look for places AI can help, build the workflow, check what it produces, and teach the people around me to use it.</p>
   <dl class="cs-meta">
     <div><dt>Built</dt><dd>2 knowledge agents, a PRD-writing skill</dd></div>
     <div><dt>Used</dt><dd>~50 people used one agent</dd></div>
-    <div><dt>Taught</dt><dd>~10 colleagues, two teams</dd></div>
+    <div><dt>Taught</dt><dd>A team of 5</dd></div>
     <div><dt>Where</dt><dd>LPL Financial, and on my own</dd></div>
   </dl>
   <div class="ai-legend"><span><i class="v2-tag real">Real</i>A project I built or ran</span><span><i class="v2-tag illus">Fictional</i>A demo with made-up data</span></div>
-</header>
-
-<nav class="cs-stepbar" aria-label="Sections" data-stepbar>
-  <ol style="grid-template-columns:repeat(4,minmax(0,1fr))">
-    <li><a href="#built"><span>01</span>Built</a></li>
-    <li><a href="#evaluated"><span>02</span>Evaluated</a></li>
-    <li><a href="#adopted"><span>03</span>Adopted</a></li>
-    <li><a href="#experimenting"><span>04</span>Experimenting</a></li>
-  </ol>
-</nav>
-
-<section class="cs-step" id="built" aria-labelledby="built-h">
+</header><section class="cs-step" id="built" aria-labelledby="built-h">
   <div class="cs-step-h">
     <span class="n">01 · Built <i class="v2-tag real" style="margin-left:8px">Real project</i></span>
     <h2 id="built-h">A knowledge agent people actually used.</h2>
@@ -46,9 +33,14 @@
     <p class="av-fine">Fictional reconstruction. No internal data or screens.</p>
   </div>
 
-</section>
-
-<section class="cs-sec" aria-labelledby="prd-h">
+</section><details class="fold"><summary><span class="fold-o">Read the full story</span><span class="fold-c">Hide the full story</span><small>5 min read</small></summary><div class="fold-body"><nav class="cs-stepbar" aria-label="Sections" data-stepbar>
+  <ol style="grid-template-columns:repeat(4,minmax(0,1fr))">
+    <li><a href="#built"><span>01</span>Built</a></li>
+    <li><a href="#evaluated"><span>02</span>Evaluated</a></li>
+    <li><a href="#adopted"><span>03</span>Adopted</a></li>
+    
+  </ol>
+</nav><section class="cs-sec" aria-labelledby="prd-h">
   <div class="ai-sec-h"><span class="n">01 · Built <i class="v2-tag real" style="margin-left:8px">Real workflow</i> <i class="v2-tag illus" style="margin-left:4px">Fictional ticket</i></span><h2 id="prd-h">From a Jira ticket to a reviewed draft.</h2><p style="font-size:17px">I built reusable Cursor skills, including a PRD writer, on top of our existing Jira integration. Click through one feature.</p></div>
   <div class="jd av-jd" data-stepper data-rv>
     <div class="jd-rail">
@@ -108,9 +100,7 @@ rules     Use only the context provided
     </div>
   </div>
 
-</section>
-
-<section class="cs-sec" id="evaluated" aria-labelledby="eval-h" style="scroll-margin-top:64px">
+</section><section class="cs-sec" id="evaluated" aria-labelledby="eval-h" style="scroll-margin-top:64px">
   <div class="ai-sec-h"><span class="n">02 · Evaluated</span><h2 id="eval-h">The draft is the start. Review is the job.</h2><p style="font-size:17px">Every workflow I build has a person in the loop. Click a step to see what happens there.</p></div>
   <div data-tgroup>
     <div class="ai-loop" role="group" aria-label="Workflow steps">
@@ -156,15 +146,13 @@ rules     Use only the context provided
     <div><b>Correctness</b><p>I check output against the source before I use it.</p></div>
     <div><b>Oversight</b><p>A person decides what gets sent, shipped or shared.</p></div>
   </div>
-</section>
-
-<section class="cs-sec cs-two" id="adopted" aria-labelledby="adopt-h" style="scroll-margin-top:64px">
+</section><section class="cs-sec cs-two" id="adopted" aria-labelledby="adopt-h" style="scroll-margin-top:64px">
   <div style="display:grid;gap:14px;align-content:start"><span class="n" style="font:400 13px var(--mono);color:var(--sand-ink)">03 · Adopted <i class="v2-tag real" style="margin-left:8px">Real</i></span><h2 id="adopt-h">Then I taught my team.</h2></div>
   <div class="cs-body">
-    <p>A lot of this was new to people. I ran hands-on sessions for about 10 colleagues across two teams, starting from the work they already did.</p>
+    <p>A lot of this was new to people. I trained a team of 5 in hands-on sessions, starting from the work they already did.</p>
     <div class="cs-figs" style="margin-top:8px">
       <div><span class="v2-tag real">Agent</span><strong>~50</strong><p>People who used one of my knowledge agents.</p></div>
-      <div><span class="v2-tag real">Training</span><strong>~10</strong><p>Colleagues in hands-on sessions. A separate group.</p></div>
+      <div><span class="v2-tag real">Training</span><strong>5</strong><p>Teammates trained in hands-on sessions. A separate group.</p></div>
     </div>
     <ul class="ai-topics" aria-label="What I taught">
       <li><b>Jira + Cursor</b><span>Draft from real tickets</span></li>
@@ -177,161 +165,12 @@ rules     Use only the context provided
       <li><b>Review</b><span>Check everything first</span></li>
     </ul>
   </div>
-</section>
-
-<section class="cs-sec" id="experimenting" aria-labelledby="exp-h" style="scroll-margin-top:64px">
-  <div class="ai-sec-h"><span class="n">04 · Experimenting <i class="v2-tag illus" style="margin-left:8px">Fictional examples</i></span><h2 id="exp-h">My own systems.</h2><p style="font-size:17px">How I use AI to learn, plan and stay organized. The workflows are real; every message, contact and task shown is made up.</p></div>
-  <div class="ai-explorer av-sys" data-tabs data-rv>
-    <div class="ai-tabs" role="tablist" aria-label="Personal and Women in Technology workflows">
-      <button role="tab" id="t1" aria-controls="tp1" aria-selected="true">Learning briefings</button>
-      <button role="tab" id="t2" aria-controls="tp2" aria-selected="false" tabindex="-1">Daily planning</button>
-      <button role="tab" id="t3" aria-controls="tp3" aria-selected="false" tabindex="-1">Networking</button>
-      <button role="tab" id="t4" aria-controls="tp4" aria-selected="false" tabindex="-1">Women in Technology</button>
-    </div>
-
-    <div class="sys" role="tabpanel" id="tp1" aria-labelledby="t1">
-      <div class="sys-l">
-        <div class="ai-case-top"><h3>Recurring AI briefings</h3><span class="ai-s ai-s-used">Used</span></div>
-        <dl class="facts">
-          <div><dt>Problem</dt><dd>AI tools change quickly, and I want to keep up beyond class.</dd></div>
-          <div><dt>AI helps with</dt><dd>Gathering developments and why they might matter</dd></div>
-          <div><dt>I decide</dt><dd>What’s worth learning, and what I actually try</dd></div>
-        </dl>
-      </div>
-      <div class="sheet brief" data-stepper>
-        <div class="sheet-meta"><span>Weekly briefing · sample, not real news</span><span data-progress></span></div>
-        <button type="button" class="brief-h" data-go="0">What changed</button>
-        <p data-show="0">A coding assistant adds support for reusable project instructions.</p>
-        <button type="button" class="brief-h" data-go="1">Why it matters</button>
-        <p data-show="1">Product teams could keep documentation standards in one place instead of in each prompt.</p>
-        <button type="button" class="brief-h" data-go="2">What I’d try</button>
-        <p data-show="2">Rebuild my PRD skill in the new format and compare the drafts side by side.</p>
-      </div>
-    </div>
-
-    <div class="sys" role="tabpanel" id="tp2" aria-labelledby="t2" hidden>
-      <div class="sys-l">
-        <div class="ai-case-top"><h3>Planning across commitments</h3><span class="ai-s ai-s-used">Used</span></div>
-        <dl class="facts">
-          <div><dt>Problem</dt><dd>Classes, Women in Technology, projects, applications, and personal goals share one week.</dd></div>
-          <div><dt>AI helps with</dt><dd>Grouping tasks, suggesting an order, flagging conflicts</dd></div>
-          <div><dt>I decide</dt><dd>What matters most, and how I spend my time</dd></div>
-        </dl>
-      </div>
-      <div class="sheet plan" id="plan" data-stepper>
-        <div class="sheet-meta"><span>Sample day</span><span><span data-show="0">Unsorted</span><span data-show="1">Proposed plan · I adjust it</span></span></div>
-        <ul class="pl-pool" data-show="0">
-          <li class="pl-task" data-flip-item data-i="0" data-slot="am" data-order="1"><span>Finish problem set</span><small>Class · due 5pm</small></li>
-          <li class="pl-task" data-flip-item data-i="1" data-slot="eve" data-order="5" data-flag><span>Club meeting</span><small>WiT · 6pm</small></li>
-          <li class="pl-task" data-flip-item data-i="2" data-slot="pm" data-order="3"><span>Send one job application</span><small>Career</small></li>
-          <li class="pl-task" data-flip-item data-i="3" data-slot="am" data-order="0"><span>Run</span><small>Personal · before class</small></li>
-          <li class="pl-task" data-flip-item data-i="4" data-slot="pm" data-order="4"><span>Reply to mentor</span><small>Networking</small></li>
-          <li class="pl-task" data-flip-item data-i="5" data-slot="am" data-order="2"><span>Confirm Thursday speaker</span><small>WiT · time-sensitive</small></li>
-          <li class="pl-task" data-flip-item data-i="6" data-slot="eve" data-order="6" data-flag><span>Office hours</span><small>Class · 6pm</small></li>
-        </ul>
-        <div class="pl-slots" data-show="1">
-          <div><h4>Morning</h4><ul data-slot-list="am"></ul></div>
-          <div><h4>Afternoon</h4><ul data-slot-list="pm"></ul></div>
-          <div><h4>Evening</h4><ul data-slot-list="eve"></ul></div>
-        </div>
-        <p class="pl-flag" data-show="1">Club meeting and office hours are both at 6pm. Move one.</p>
-        <div class="ctrl"><button type="button" class="btn-t" data-go="0" data-show="1">← Unsorted</button><button type="button" class="btn-t" data-go="1" data-show="0">Organize the day →</button></div>
-      </div>
-    </div>
-
-    <div class="sys" role="tabpanel" id="tp3" aria-labelledby="t3" hidden>
-      <div class="sys-l">
-        <div class="ai-case-top"><h3>Networking research</h3><span class="ai-s ai-s-used">Used</span></div>
-        <dl class="facts">
-          <div><dt>Problem</dt><dd>Good outreach takes research, and it’s easy to lose track of conversations.</dd></div>
-          <div><dt>AI helps with</dt><dd>Research, preparation, and keeping context</dd></div>
-          <div><dt>I decide</dt><dd>Who to contact and exactly what I send. Nothing goes out automatically.</dd></div>
-        </dl>
-      </div>
-      <div class="net" data-stepper>
-        <ol class="pipe">
-          <li><button type="button" data-go="0"><span class="dot" aria-hidden="true"></span>Identify</button></li>
-          <li><button type="button" data-go="1"><span class="dot" aria-hidden="true"></span>Research</button></li>
-          <li><button type="button" data-go="2"><span class="dot" aria-hidden="true"></span>Common ground</button></li>
-          <li><button type="button" data-go="3"><span class="dot" aria-hidden="true"></span>Draft note</button></li>
-          <li><button type="button" data-go="4"><span class="dot" aria-hidden="true"></span>Follow up</button></li>
-        </ol>
-        <div class="sheet" aria-live="polite">
-          <div class="sheet-meta"><span>Contact record · fictional</span><span data-progress></span></div>
-          <div class="rec"><span class="rec-av" aria-hidden="true">AM</span><div><strong>Alex M.</strong><small>Product manager, developer-tools company</small></div></div>
-          <dl class="kv kv-stack">
-            <div data-show="1 2 3 4" class="in"><dt>Background</dt><dd>Started in product marketing. Writes about onboarding.</dd></div>
-            <div data-show="2 3 4" class="in"><dt>Common ground</dt><dd>We both moved from marketing into product.</dd></div>
-            <div data-show="3 4" class="in"><dt>Draft</dt><dd class="note">“Hi Alex, I read your post on onboarding. I’m also moving from marketing into product and would love to hear how you made the switch.”</dd></div>
-            <div data-show="4" class="in"><dt>Status</dt><dd>Sent by me · follow up in two weeks</dd></div>
-          </dl>
-          <p class="who" data-show="0 1 2">AI helps me research. I choose who to reach out to.</p>
-          <p class="who" data-show="3 4">I rewrite the draft in my own words before sending.</p>
-        </div>
-        <div class="ctrl"><button type="button" class="btn-t" data-prev>← Back</button><button type="button" class="btn-t" data-next>Next →</button></div>
-      </div>
-    </div>
-
-    <div class="sys" role="tabpanel" id="tp4" aria-labelledby="t4" hidden>
-      <div class="sys-l">
-        <div class="ai-case-top"><h3>AI-assisted club operations</h3><span class="ai-s ai-s-exp">Exploring</span></div>
-        <dl class="facts">
-          <div><dt>Problem</dt><dd>Running <a href="women-in-tech.html">Women in Technology</a> means coordinating speakers, events, and partners, and messages get buried.</dd></div>
-          <div><dt>AI helps with</dt><dd>Sorting updates, drafting replies, keeping context</dd></div>
-          <div><dt>I decide</dt><dd>What’s a priority, and every message before it’s sent</dd></div>
-        </dl>
-      </div>
-      <div class="wit" data-stepper>
-        <ol class="pipe">
-          <li><button type="button" data-go="0"><span class="dot" aria-hidden="true"></span>Messages</button></li>
-          <li><button type="button" data-go="1"><span class="dot" aria-hidden="true"></span>Triage</button></li>
-          <li><button type="button" data-go="2"><span class="dot" aria-hidden="true"></span>Drafts &amp; tasks</button></li>
-          <li><button type="button" data-go="3"><span class="dot" aria-hidden="true"></span>Outreach</button></li>
-          <li><button type="button" data-go="4"><span class="dot" aria-hidden="true"></span>Review</button></li>
-        </ol>
-        <div class="sheet" aria-live="polite">
-          <div class="sheet-meta"><span>Concept in development · fictional messages</span><span data-progress></span></div>
-          <ul class="msgs" data-show="0 1">
-            <li class="msg" data-flip-item style="--p:3"><span class="msg-av" aria-hidden="true">S</span><div><small>#general · Sam</small><p>Great turnout last night, thanks everyone.</p></div><em class="pri pri-low" data-show="1">FYI</em></li>
-            <li class="msg" data-flip-item style="--p:0"><span class="msg-av" aria-hidden="true">M</span><div><small>#speakers · Maya</small><p>Speaker for Thursday needs room details by tomorrow.</p></div><em class="pri pri-hi" data-show="1">Deadline</em></li>
-            <li class="msg" data-flip-item style="--p:2"><span class="msg-av" aria-hidden="true">D</span><div><small>#events · Dana</small><p>Should we move the workshop to the larger room?</p></div><em class="pri" data-show="1">Decision</em></li>
-            <li class="msg" data-flip-item style="--p:1"><span class="msg-av" aria-hidden="true">P</span><div><small>#partners · Priya</small><p>Partner company replied, wants a call next week.</p></div><em class="pri pri-hi" data-show="1">Action</em></li>
-          </ul>
-          <div class="wit-draft" data-show="2">
-            <h4>Draft reply to Maya</h4>
-            <p class="note">“Thanks for the heads up. I’ll send the room and parking details to the speaker today.”</p>
-            <h4>Action items</h4>
-            <ul class="ticks"><li>Send room details · today</li><li>Schedule partner call · this week</li><li>Decide on workshop room · board vote</li></ul>
-          </div>
-          <table class="trk" data-show="3">
-            <caption class="sr">Outreach tracker</caption>
-            <thead><tr><th scope="col">Contact</th><th scope="col">Status</th><th scope="col">Next</th></tr></thead>
-            <tbody><tr><td>Speaker A</td><td>Confirmed</td><td>Send logistics</td></tr><tr><td>Partner B</td><td>Awaiting reply</td><td>Follow up Friday</td></tr><tr><td>Speaker C</td><td>Researching</td><td>Draft intro</td></tr></tbody>
-          </table>
-          <div data-show="4" data-checklist data-done-text="Ready for me to send">
-            <fieldset class="checks"><legend class="sr">Review checklist</legend>
-              <label><input type="checkbox"/> Priorities look right</label>
-              <label><input type="checkbox"/> Reply sounds like me</label>
-              <label><input type="checkbox"/> No private details shared</label>
-            </fieldset>
-            <p class="chk-status" data-check-status></p>
-          </div>
-        </div>
-        <div class="ctrl"><button type="button" class="btn-t" data-prev>← Back</button><button type="button" class="btn-t" data-next>Next →</button></div>
-      </div>
-    </div>
-  </div>
-
-</section>
-
-<section class="cs-sec cs-two" aria-label="Tools and what’s next">
+</section><section class="cs-sec cs-two" aria-label="Tools and what’s next">
   <div style="display:grid;gap:8px;align-content:start"><span class="v2-label">Tools</span><p style="font-size:17px">Cursor · Claude · Claude Code · ChatGPT · Microsoft Copilot · GitHub Copilot · MCP · Jira · Figma</p></div>
-  <div style="display:grid;gap:8px;align-content:start"><span class="v2-label">Learning next</span><p style="font-size:17px">Advanced Claude Code, AI orchestration, and building my own agents.</p><a class="v2-link" href="toolkit.html" style="justify-self:start;margin-top:8px">Full toolkit <span aria-hidden="true">→</span></a></div>
-</section>
-
-<nav class="cs-next" aria-label="Next"><a href="unicircle.html"><span>Next</span><b>UniCircle →</b></a><a href="lpl.html"><span>Previous</span><b>LPL Financial</b></a></nav>
-</main>
-<footer class="v2-plain-foot" id="contact"><span>© 2026 Jaden Rones · <a href="mailto:jrones@ucsd.edu">jrones@ucsd.edu</a> · <a href="tel:+18582547704">858-254-7704</a> · <a href="https://github.com/jadenrones2-blip" rel="noopener noreferrer" target="_blank">GitHub ↗</a></span><nav aria-label="Footer"><a href="work.html">Work</a><a href="ai.html">AI Lab</a><a href="about.html">About</a><a href="toolkit.html">Toolkit</a></nav></footer>
+  <div style="display:grid;gap:8px;align-content:start"><span class="v2-label">Learning next</span><p style="font-size:17px">Advanced Claude Code, AI orchestration, and building my own agents.</p><a class="v2-link" href="about.html#toolkit" style="justify-self:start;margin-top:8px">Full toolkit <span aria-hidden="true">→</span></a></div>
+</section></div></details><nav class="cs-next" aria-label="Next"><a href="unicircle.html"><span>Next</span><b>UniCircle →</b></a><a href="lpl.html"><span>Previous</span><b>LPL Financial</b></a></nav></main>
+<footer class="v2-plain-foot" id="contact"><span>© 2026 Jaden Rones · <a href="mailto:jrones@ucsd.edu">jrones@ucsd.edu</a> · <a href="tel:+18582547704">858-254-7704</a> · <a href="https://github.com/jadenrones2-blip" rel="noopener noreferrer" target="_blank">GitHub ↗</a></span><nav aria-label="Footer"><a href="work.html">Work</a><a href="ai.html">AI Lab</a><a href="about.html">About</a></nav></footer>
 <script src="ai.js"></script>
 <script src="v2.js"></script>
+<script src="fx.js"></script>
 </body></html>

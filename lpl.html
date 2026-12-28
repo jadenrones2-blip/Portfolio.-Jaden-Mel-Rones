@@ -1,11 +1,9 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Jaden Rones: LPL Financial case study. Discovery, prioritization, a dashboard prototype and requirements for advisor repapering workflows." name="description"/><title>LPL Financial · Jaden Rones</title><link href="v2.css" rel="stylesheet"/><script>document.documentElement.classList.add('js')</script></head>
-<body class="v2">
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Jaden Rones: LPL Financial case study. Discovery, prioritization, a dashboard prototype and requirements for advisor repapering workflows." name="description"/><title>LPL Financial · Jaden Rones</title><link href="v2.css" rel="stylesheet"/><script>document.documentElement.classList.add('js')</script><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=Newsreader:wght@400&amp;display=swap" rel="stylesheet"/><link href="fx.css" rel="stylesheet"/><link href="cover.css" rel="stylesheet"/></head>
+<body class="v2 fx">
 <a class="v2-skip" href="#main">Skip to content</a>
-<header class="v2-nav"><a class="v2-name" href="index.html">Jaden Rones</a><nav aria-label="Primary"><a href="work.html" aria-current="page">Work</a><a href="ai.html">AI Lab</a><a href="about.html">About</a><a href="toolkit.html">Toolkit</a><a href="#contact">Contact</a></nav></header>
-<main id="main">
-
-<header class="cs-hero">
+<header class="v2-nav"><a class="v2-name" href="index.html">Jaden Rones</a><nav aria-label="Primary"><a href="work.html" aria-current="page">Work</a><a href="ai.html">AI Lab</a><a href="about.html">About</a><a class="nav-cv" href="assets/Jaden-Rones-Resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="#contact">Contact</a></nav></header>
+<main id="main"><header class="cs-hero">
   <a class="cs-back" href="work.html">← All work</a>
   <span class="v2-label">LPL Financial · Technology product intern · Summer 2026</span>
   <h1>Making advisor transitions <em>easier to follow.</em></h1>
@@ -16,23 +14,15 @@
     <div><dt>Research</dt><dd>~15 stakeholder interviews</dd></div>
     <div><dt>Status</dt><dd>Prototype · not shipped</dd></div>
   </dl>
-</header>
-
-<figure class="cs-full"><img src="assets/lpl-presentation-safe.jpg" alt="Jaden presenting her LPL Financial capstone; sensitive presentation details are obscured"/><figcaption>Presenting my capstone to senior leadership. Internal content is obscured.</figcaption></figure>
-
-<section class="cs-sec cs-two" data-v2rv>
+</header><figure class="cs-full"><img src="assets/lpl-presentation-safe.jpg" alt="Jaden presenting her LPL Financial capstone; sensitive presentation details are obscured"/><figcaption>Presenting my capstone to senior leadership. Internal content is obscured.</figcaption></figure><section class="gl" aria-label="At a glance"><div class="gl-in"><div class="gl-c"><span class="gl-k">The problem</span><p>When advisors move to LPL, their client accounts have to be repapered, and progress was hard to track across teams.</p></div><div class="gl-c"><span class="gl-k">What I did</span><p>Led about 15 discovery conversations and reframed the problem from speed to visibility: advisors didn’t need a faster workflow, they needed to see what was done, missing or blocked. Then I prototyped a status dashboard and rewrote the requirements with engineering.</p></div><div class="gl-c"><span class="gl-k">Outcome</span><p>Presented to an EVP, who asked why it wasn’t already implemented. It’s planned for implementation but hasn’t shipped, so the ~200 hours a year across ~2,900 advisors is a projection.</p></div></div></section><details class="fold"><summary><span class="fold-o">Read the full story</span><span class="fold-c">Hide the full story</span><small>4 min read</small></summary><div class="fold-body"><section class="cs-sec cs-two" data-v2rv>
   <h2>A large transformation, experienced one workflow at a time.</h2>
   <div class="cs-body">
     <p>When advisors move to LPL, their client accounts have to be repapered. That means coordinating documents, signatures and status across several teams. My work focused on the parts where advisors and support teams had to track progress and resolve exceptions.</p>
     <p>I didn’t own the NextGen platform or the conversion program. My job was to investigate specific pain points, propose a more useful experience, and help turn it into work engineers could pick up.</p>
   </div>
-</section>
-
-<section class="cs-sec" data-v2rv>
+</section><section class="cs-sec" data-v2rv>
   <p class="cs-q"><small>The question I worked on</small>How might we give advisors a clearer view of what’s happening, what matters next, and where they need help?</p>
-</section>
-
-<nav class="cs-stepbar" aria-label="Case study steps" data-stepbar>
+</section><nav class="cs-stepbar" aria-label="Case study steps" data-stepbar>
   <ol>
     <li><a href="#research"><span>01</span>Research</a></li>
     <li><a href="#prioritize"><span>02</span>Prioritize</a></li>
@@ -40,9 +30,7 @@
     <li><a href="#requirements"><span>04</span>Requirements</a></li>
     <li><a href="#impact"><span>05</span>Impact</a></li>
   </ol>
-</nav>
-
-<section class="cs-step" id="research" aria-labelledby="research-h">
+</nav><section class="cs-step" id="research" aria-labelledby="research-h">
   <div class="cs-step-h">
     <span class="n">01 · Research</span>
     <h2 id="research-h">No roadmap, and no direct line to advisors.</h2>
@@ -72,9 +60,7 @@
       <div class="cs-art-foot">Themes from discovery, not quantified usability findings.</div>
     </div>
   </div>
-</section>
-
-<section class="cs-step" id="prioritize" aria-labelledby="prioritize-h">
+</section><section class="cs-step" id="prioritize" aria-labelledby="prioritize-h">
   <div class="cs-step-h">
     <span class="n">02 · Prioritize</span>
     <h2 id="prioritize-h">Narrowing many problems to one.</h2>
@@ -100,9 +86,7 @@
       <div><span>Balance</span><b>Useful detail vs. overload</b><p>Keep supporting information available without creating another complex workflow.</p></div>
     </div>
   </div>
-</section>
-
-<section class="cs-step" id="prototype" aria-labelledby="prototype-h">
+</section><section class="cs-step" id="prototype" aria-labelledby="prototype-h">
   <div class="cs-step-h">
     <span class="n">03 · Prototype</span>
     <h2 id="prototype-h">From scattered status to one view.</h2>
@@ -140,9 +124,7 @@
       </ol>
     </div>
   </div>
-</section>
-
-<section class="cs-step" id="requirements" aria-labelledby="requirements-h">
+</section><section class="cs-step" id="requirements" aria-labelledby="requirements-h">
   <div class="cs-step-h">
     <span class="n">04 · Requirements</span>
     <h2 id="requirements-h">Rewriting the stories after engineers weighed in.</h2>
@@ -168,9 +150,7 @@
     </div>
     <p class="cs-lesson">Requirements are a conversation. A story is useful when the people building it understand it the same way I do.</p>
   </div>
-</section>
-
-<section class="cs-step" id="impact" aria-labelledby="impact-h">
+</section><section class="cs-step" id="impact" aria-labelledby="impact-h">
   <div class="cs-step-h">
     <span class="n">05 · Impact</span>
     <h2 id="impact-h">A projection, not a result.</h2>
@@ -189,25 +169,19 @@
       <div><b>Engineering handoff</b><p>Structured requirements and user stories engineers could evaluate.</p></div>
     </div>
   </div>
-</section>
-
-<section class="cs-sec cs-two" data-v2rv>
+</section><section class="cs-sec cs-two" data-v2rv>
   <div style="display:grid;gap:14px;align-content:start"><span class="v2-label">Beyond the capstone</span><h2>Helping my team use AI in their own work.</h2></div>
   <div class="cs-body">
     <p>Separately from the dashboard, I built two knowledge agents and reusable Cursor workflows, including a PRD writer, then ran hands-on sessions so colleagues could use them in their own requirements and documentation.</p>
     <div class="cs-figs" style="margin-top:8px">
       <div><span class="v2-tag real">Built</span><strong>2</strong><p>Knowledge agents I built myself.</p></div>
       <div><span class="v2-tag real">Used</span><strong>~50</strong><p>People who used one of those agents.</p></div>
-      <div><span class="v2-tag real">Taught</span><strong>~10</strong><p>Colleagues across two teams in hands-on sessions.</p></div>
+      <div><span class="v2-tag real">Taught</span><strong>5</strong><p>Teammates trained in hands-on sessions.</p></div>
     </div>
     <a class="v2-link" href="ai.html">See how it works in the AI Lab <span aria-hidden="true">→</span></a>
   </div>
-</section>
-
-<section class="cs-take" data-v2rv><span class="v2-label">What I took away</span><p style="margin-top:16px">I got better at asking questions across teams and breaking messy workflows into smaller decisions, and at holding off on features until I understood what would actually help.</p></section>
-
-<nav class="cs-next" aria-label="Next"><a href="ai.html"><span>Next</span><b>AI Product Lab →</b></a><a href="work.html"><span>Or</span><b>All work</b></a></nav>
-</main>
-<footer class="v2-plain-foot" id="contact"><span>© 2026 Jaden Rones · <a href="mailto:jrones@ucsd.edu">jrones@ucsd.edu</a> · <a href="tel:+18582547704">858-254-7704</a> · <a href="https://github.com/jadenrones2-blip" rel="noopener noreferrer" target="_blank">GitHub ↗</a></span><nav aria-label="Footer"><a href="work.html">Work</a><a href="ai.html">AI Lab</a><a href="about.html">About</a><a href="toolkit.html">Toolkit</a></nav></footer>
+</section><section class="cs-take" data-v2rv><span class="v2-label">What I took away</span><p style="margin-top:16px">I got better at asking questions across teams and breaking messy workflows into smaller decisions, and at holding off on features until I understood what would actually help.</p></section></div></details><nav class="cs-next" aria-label="Next"><a href="ai.html"><span>Next</span><b>AI Product Lab →</b></a><a href="work.html"><span>Or</span><b>All work</b></a></nav></main>
+<footer class="v2-plain-foot" id="contact"><span>© 2026 Jaden Rones · <a href="mailto:jrones@ucsd.edu">jrones@ucsd.edu</a> · <a href="tel:+18582547704">858-254-7704</a> · <a href="https://github.com/jadenrones2-blip" rel="noopener noreferrer" target="_blank">GitHub ↗</a></span><nav aria-label="Footer"><a href="work.html">Work</a><a href="ai.html">AI Lab</a><a href="about.html">About</a></nav></footer>
 <script src="v2.js"></script>
+<script src="fx.js"></script>
 </body></html>

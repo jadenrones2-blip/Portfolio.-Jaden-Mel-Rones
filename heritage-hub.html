@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Jaden Rones: Heritage Hub case study. A dual-agent AI prototype built by a three-person team in 24 hours, 1st Place for Most Impact Potential at the LPL Financial 2026 University Hackathon." name="description"/><title>Heritage Hub · Jaden Rones</title><link href="v2.css" rel="stylesheet"/><link href="hh.css" rel="stylesheet"/><script>document.documentElement.classList.add('js')</script><link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=Newsreader:wght@400&amp;display=swap" rel="stylesheet"/><link href="fx.css" rel="stylesheet"/><link href="cover.css" rel="stylesheet"/></head>
+<body class="v2 fx">
+<a class="v2-skip" href="#main">Skip to content</a>
+<header class="v2-nav"><a class="v2-name" href="index.html">Jaden Rones</a><nav aria-label="Primary"><a href="work.html" aria-current="page">Work</a><a href="ai.html">AI Lab</a><a href="about.html">About</a><a class="nav-cv" href="assets/Jaden-Rones-Resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="#contact">Contact</a></nav></header>
+<main id="main"><header class="cs-hero">
+  <a class="cs-back" href="work.html">← All work</a>
+  <span class="v2-label">Heritage Hub · LPL Financial 2026 University Hackathon</span>
+  <h1>Bridging generational wealth transfer <em>through AI.</em></h1>
+  <p class="cs-deck">A dual-agent AI prototype that catches paperwork problems earlier and helps beneficiaries connect inherited wealth to goals that matter to them. Built by three of us in 24 hours.</p>
+  <span class="hh-award"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="9" r="6" stroke="#D8B69B" stroke-width="1.6"/><path d="M8.5 14 7 22l5-2.6L17 22l-1.5-8" stroke="#D8B69B" stroke-width="1.6" stroke-linejoin="round"/></svg><span><b>1st Place</b> · Most Impact Potential</span></span>
+  <dl class="cs-meta">
+    <div><dt>Organization</dt><dd>LPL Financial · 2026</dd></div>
+    <div><dt>Timeline</dt><dd>24-hour hackathon</dd></div>
+    <div><dt>Team</dt><dd>3 people</dd></div>
+    <div><dt>My role</dt><dd>Product, UX, development, demo</dd></div>
+    <div><dt>Status</dt><dd>Working prototype · not deployed</dd></div>
+  </dl>
+  <div class="hh-tags" aria-label="Technologies"><span>React 18</span><span>Vite</span><span>Flask</span><span>Amazon Textract</span><span>Amazon Bedrock</span><span>Claude 3 Sonnet</span><span>Amazon S3</span></div>
+</header><div class="hh-hero-art">
+  <div class="hh-hero-grid" role="img" aria-label="Illustration of the two agents. On the left, Echo reviews an uploaded form and flags a missing beneficiary name and a missing signature date. On the right, Bridge shows a goal card for a home down payment with a progress bar and a plain-language summary.">
+    <div class="hh-doc" aria-hidden="true">
+      <div class="hh-doc-top"><b>Echo · document check</b><span class="v2-mono">Sample form</span></div>
+      <em style="width:90%"></em><em style="width:72%"></em><em style="width:80%"></em>
+      <div class="hh-flag hi"><i></i><div>Beneficiary name not found<small>High priority · needs a person to review</small></div></div>
+      <div class="hh-flag md"><i></i><div>Signature date missing<small>Medium priority</small></div></div>
+      <div class="hh-flag ok"><i></i><div>Account type selected<small>Looks complete</small></div></div>
+    </div>
+    <div class="hh-join" aria-hidden="true"><svg width="40" height="24" viewBox="0 0 40 24" fill="none"><path d="M2 12h34m-7-7 7 7-7 7" stroke="currentColor" stroke-width="1.5"/></svg></div>
+    <div class="hh-goal" aria-hidden="true">
+      <div class="hh-goal-h"><b>Home down payment</b><span class="v2-mono">5-year goal</span></div>
+      <div class="hh-goal-n"><strong>$20,000</strong><span>of $100,000</span></div>
+      <div class="hh-bar"><i style="width:20%"></i></div>
+      <p class="hh-plain">Bridge · “This account holds a mix of stock and bond funds. Here’s how it lines up with the goal you set.”</p>
+    </div>
+  </div>
+  <div class="hh-hero-cap"><span>Illustrative reconstruction with sample data. Not screenshots of the app.</span><span>No client or internal LPL data</span></div>
+</div><section class="pb" id="brief" aria-label="Product brief"><div class="pb-row"><h2 class="pb-k">The problem</h2><div class="pb-v"><p class="pb-lead">Someone inherits an account and gets a stack of statements full of terms they don’t recognize.</p><p>Meanwhile the transfer paperwork comes back “Not in Good Order” because a beneficiary name or signature date is missing, and the process starts over.</p><p class="pb-why"><b>Why it’s hard.</b> It’s one moment seen from two sides. The firm needs complete paperwork, and the heir needs to understand what they now have.</p></div></div><div class="pb-row"><h2 class="pb-k">Who it’s for</h2><div class="pb-v"><p>Two users. Beneficiaries receiving inherited accounts, who want to know what they have and what it means for goals like a home or retirement. And the operations teams at firms like LPL who review transfer paperwork.</p></div></div><div class="pb-row"><h2 class="pb-k">Our solution</h2><div class="pb-v"><p class="pb-lead">The insight: if it’s one moment, one product can help both sides.</p><p><b>Echo</b> reads an uploaded form and flags likely problems before it’s submitted, each with a priority and a confidence level. <b>Bridge</b> turns a portfolio statement into plain language and Goal Cards that show progress toward a goal the beneficiary sets.</p><p class="pb-why"><b>Built responsibly.</b> Echo supports reviewers; it doesn’t replace them. Goal Cards are education, not investment advice. <b>My part:</b> I set up most of the AWS side (Textract, Bedrock and S3), defined what each agent should do and why, designed the entire interface, and gave the final demo.</p></div></div></section><details class="fold"><summary><span class="fold-o">Read the full story</span><span class="fold-c">Hide the full story</span><small>6 min read</small></summary><div class="fold-body"><section class="cs-sec cs-two" data-v2rv>
+  <h2>A real problem, a working demo, 24 hours.</h2>
+  <div class="cs-body">
+    <p>Heritage Hub came out of LPL Financial’s 2026 University Hackathon. Our team of three had 24 hours to pick a problem in wealth management, build something that worked, and pitch it.</p>
+    <p>We chose the moment assets pass from one generation to the next. Our prototype pairs two AI agents: <b>Echo</b>, which checks financial paperwork for problems before it’s submitted, and <b>Bridge</b>, which turns portfolio statements into plain language and goal cards a beneficiary can actually use.</p>
+  </div>
+</section><section class="cs-sec" data-v2rv>
+  <p class="cs-q"><small>The question we built around</small>How might AI make inherited wealth easier to process for the firm, and easier to understand for the people receiving it?</p>
+</section><nav class="cs-stepbar" aria-label="Case study sections" data-stepbar>
+  <ol>
+    <li><a href="#problem"><span>01</span>Problem</a></li>
+    <li><a href="#solution"><span>02</span>Solution</a></li>
+    <li><a href="#experience"><span>03</span>Experience</a></li>
+    <li><a href="#contributions"><span>04</span>My role</a></li>
+    <li><a href="#architecture"><span>05</span>Architecture</a></li>
+  </ol>
+</nav><section class="cs-step" id="problem" aria-labelledby="problem-h">
+  <div class="cs-step-h">
+    <span class="n">01 · The problem</span>
+    <h2 id="problem-h">When wealth changes hands, two things break.</h2>
+    <div class="cs-body"><p>The transfer of wealth between generations is a multitrillion-dollar shift, and much of it runs through advisors and firms like LPL. Heirs inherit accounts full of unfamiliar terms and paperwork. Firms deal with forms that come back incomplete and need manual review.</p></div>
+  </div>
+  <div style="display:grid;gap:20px">
+    <div class="hh-two">
+      <div><span>Problem 1 · For the firm</span><b>Operational friction</b><p>Paperwork can arrive with missing or inconsistent information. These “Not in Good Order” (NIGO) issues send forms back and slow processing down.</p></div>
+      <div><span>Problem 2 · For the beneficiary</span><b>Understanding</b><p>Beneficiaries often can’t tell what they’ve inherited or what it means for their own plans, like a home, retirement or an emergency fund.</p></div>
+    </div>
+    <p class="cs-lesson">Our bet: these are the same moment seen from two sides, so one product could help with both.</p>
+  </div>
+</section><section class="cs-step" id="solution" aria-labelledby="solution-h">
+  <div class="cs-step-h">
+    <span class="n">02 · Our solution</span>
+    <h2 id="solution-h">Two agents, one experience.</h2>
+    <div class="cs-body"><p>Both agents start the same way: Amazon Textract pulls the text out of an uploaded PDF or image. From there, Echo checks it and Bridge explains it.</p></div>
+  </div>
+  <div class="hh-agents">
+    <article class="hh-agent" data-v2rv>
+      <div class="hh-agent-h"><span class="v2-label">Agent 01 · Document intelligence</span><h3>Echo</h3><p>Spots likely NIGO issues earlier, before a form goes in.</p></div>
+      <ol>
+        <li>A user uploads a financial document (PDF, PNG or JPG).</li>
+        <li>Textract extracts the text. Textract only reads the document; it doesn’t judge it.</li>
+        <li>Echo’s checking logic looks for common issues, like a missing signature, beneficiary details or dates.</li>
+        <li>Results show each issue with a priority and an overall confidence level.</li>
+      </ol>
+      <div class="cs-art-body" style="border-top:1px solid var(--line)">
+        <div class="hh-rag" aria-label="Confidence levels">
+          <div class="g"><b>Green</b><span>Automated: simple data entry the AI can handle.</span></div>
+          <div class="y"><b>Yellow</b><span>Assisted: summarized, with items highlighted for review.</span></div>
+          <div class="r"><b>Red</b><span>Manual: complex issues a person has to review.</span></div>
+        </div>
+      </div>
+      <div class="hh-agent-v"><small>Why it matters</small>Catching avoidable errors earlier means less back-and-forth. Echo supports reviewers; it doesn’t replace them or guarantee compliance.</div>
+    </article>
+    <article class="hh-agent" data-v2rv>
+      <div class="hh-agent-h"><span class="v2-label">Agent 02 · Portfolio summarizer</span><h3>Bridge</h3><p>Helps a beneficiary understand what they have, in words they’d use.</p></div>
+      <ol>
+        <li>A beneficiary uploads a portfolio statement.</li>
+        <li>Textract extracts the account information.</li>
+        <li>Amazon Bedrock, running Claude 3 Sonnet, writes a plain-language summary.</li>
+        <li>A short questionnaire captures their focus, target amount and timeline.</li>
+        <li>Goal Cards show progress toward that goal: current value against the target.</li>
+      </ol>
+      <div class="hh-agent-v"><small>Why it matters</small>It connects numbers on a statement to something personal. Goal Cards are an education tool, not investment advice.</div>
+    </article>
+  </div>
+</section><section class="cs-sec" id="experience" aria-labelledby="experience-h" style="scroll-margin-top:64px">
+  <div class="cs-step-h" style="margin-bottom:36px">
+    <span class="n">03 · Product experience</span>
+    <h2 id="experience-h">From a stack of paperwork to a plan, in five steps.</h2>
+  </div>
+  <ol class="hh-flow" data-v2rv>
+    <li><small>Onboarding</small><b>Personalize</b><p>Three questions: financial focus, target amount and timeline.</p></li>
+    <li><small>Input</small><b>Upload</b><p>Add financial or portfolio documents as PDFs or images.</p></li>
+    <li class="agent"><small>Echo</small><b>Analyze</b><p>Flags potential NIGO issues, with a priority for each.</p></li>
+    <li class="agent"><small>Bridge</small><b>Understand</b><p>Explains the portfolio in plain language.</p></li>
+    <li><small>Output</small><b>Plan</b><p>Goal Cards show the target and progress toward it.</p></li>
+  </ol>
+  <p class="cs-cap">Goal progress = current value ÷ target. For example, $20,000 toward a $100,000 goal shows as 20%.</p>
+  <div class="cs-step-h" style="margin:clamp(56px,7vw,88px) 0 24px"><h3 style="font-size:clamp(28px,3vw,40px);line-height:1.05">What the two screens show.</h3></div>
+  <div class="cs-art hh-mock" data-tgroup data-v2rv>
+    <div class="cs-art-bar"><div class="cs-toggle" role="group" aria-label="Choose a screen"><button type="button" data-show="echo">Echo results</button><button type="button" data-show="bridge">Bridge summary</button></div><span class="v2-tag illus">Illustrative reconstruction · sample data</span></div>
+
+    <div class="cs-art-body" data-view="echo">
+      <div class="hm-head"><b>Compliance health dashboard</b><span class="hm-badge amber"><i></i>Amber · review required</span></div>
+      <div class="hm-stats">
+        <div><strong>2</strong><span>Issues found</span></div>
+        <div><strong>65%</strong><span>Confidence score</span><em class="hh-bar"><i style="width:65%;background:#C08A2E"></i></em></div>
+        <div><strong class="hm-word">Assisted</strong><span>Confidence level · flagged for review</span></div>
+      </div>
+      <div class="hm-sub"><b>NIGO analysis results</b><span class="hm-chip">NIGO</span></div>
+      <ul class="hm-issues">
+        <li class="hi"><span class="hm-sev">High</span><div><b>beneficiary_name</b><p>Required field not found in the document. This would delay account opening.</p></div></li>
+        <li class="md"><span class="hm-sev">Medium</span><div><b>signature_date</b><p>Signature date is missing.</p></div></li>
+      </ul>
+      <div class="hm-extract"><span class="v2-mono">Extracted data</span><dl><div><dt>Account type</dt><dd>Individual brokerage</dd></div><div><dt>Total balance</dt><dd>$48,200</dd></div><div><dt>Asset classes</dt><dd>Stocks, bonds, cash</dd></div></dl></div>
+    </div>
+
+    <div class="cs-art-body" data-view="bridge">
+      <div class="hm-cols">
+        <div class="hm-col">
+          <span class="v2-label">The snapshot</span>
+          <div class="hm-total"><span>Total assets</span><strong>$118,400</strong></div>
+          <div class="hm-block"><small>Account breakdown</small>
+            <div class="hm-row"><span>Brokerage</span><b>$48,200</b></div>
+            <div class="hm-row"><span>Traditional IRA</span><b>$61,900</b></div>
+            <div class="hm-row"><span>Cash</span><b>$8,300</b></div>
+          </div>
+          <div class="hm-block"><small>Asset allocation</small>
+            <div class="hm-alloc" aria-hidden="true"><i style="width:62%;background:var(--ocean)"></i><i style="width:28%;background:var(--glass)"></i><i style="width:10%;background:var(--sand)"></i></div>
+            <div class="hm-legend"><span><i style="background:var(--ocean)"></i>Stocks 62%</span><span><i style="background:var(--glass)"></i>Bonds 28%</span><span><i style="background:var(--sand)"></i>Cash 10%</span></div>
+          </div>
+          <div class="hm-block"><small>Top 3 holdings</small>
+            <div class="hm-row"><span><code>FUND A</code> Total market index</span><b>$31,500</b></div>
+            <div class="hm-row"><span><code>FUND B</code> Core bond</span><b>$22,100</b></div>
+            <div class="hm-row"><span><code>FUND C</code> International equity</span><b>$14,800</b></div>
+          </div>
+        </div>
+        <div class="hm-col hm-bridge">
+          <span class="v2-label">The bridge</span>
+          <div class="hm-goal"><small>Primary goal · 5-year home down payment</small>
+            <div class="hh-goal-n"><strong>24%</strong><span>$48,200 of $200,000</span></div>
+            <div class="hh-bar"><i style="width:24%"></i></div>
+          </div>
+          <div class="hm-row"><span>Gap to target</span><b>$151,800</b></div>
+          <div class="hm-row"><span>Verified status</span><b class="hm-ok">Verified</b></div>
+          <div class="hm-row"><span>Projected completion</span><b>Dec 2029</b></div>
+          <p class="hh-plain">Sample summary · “Most of this money is in broad stock and bond funds. Your brokerage account is the one counted toward your home goal.”</p>
+        </div>
+      </div>
+    </div>
+    <div class="cs-art-foot">Rebuilt from the fields the app displays. All names and numbers are made up.</div>
+  </div>
+</section><section class="cs-step" id="contributions" aria-labelledby="contrib-h">
+  <div class="cs-step-h">
+    <span class="n">04 · My contributions</span>
+    <h2 id="contrib-h">I built alongside the team, not just pitched.</h2>
+    <div class="cs-body"><p>With three people and 24 hours, everyone did a bit of everything. My work spanned product, user experience, code and the final demo.</p></div>
+  </div>
+  <div>
+    <div class="hh-contrib">
+      <div><b>Product framing</b><p>Defined what each agent should do and why, helped shape the two-agent idea, and decided what we could realistically finish in 24 hours.</p></div>
+      <div><b>User experience</b><p>Designed the full interface: how someone moves through the app, reads their results and connects a document to a personal goal.</p></div>
+      <div><b>Hands-on development</b><p>Handled most of the AWS setup, connecting Textract, Bedrock and S3, and worked with my teammates on the frontend and backend: writing code, wiring things together and troubleshooting.</p></div>
+      <div><b>Testing and iteration</b><p>Helped refine the prototype and work through problems so it was ready to demo before the deadline.</p></div>
+      <div><b>Storytelling</b><p>Helped present the user problem, our solution, the technical approach and the potential business value.</p></div>
+    </div>
+    <p class="hh-note">Heritage Hub was a shared effort by a three-person team. These are the areas I contributed to, not parts I owned alone.</p>
+  </div>
+</section><section class="cs-step" id="architecture" aria-labelledby="arch-h">
+  <div class="cs-step-h">
+    <span class="n">05 · Technical architecture</span>
+    <h2 id="arch-h">How it fits together.</h2>
+    <div class="cs-body"><p>For anyone who wants the details. We designed it around AWS services LPL could build on later, but it is a hackathon prototype, not a production system.</p></div>
+  </div>
+  <div class="cs-art">
+    <div class="cs-art-bar"><span>System overview</span><span class="v2-tag real">From the repository</span></div>
+    <div class="cs-art-body hh-arch">
+      <div class="hh-node"><small>Frontend</small><b>React 18 + Vite</b><span>Upload screens, Echo results, Bridge summary and Goal Cards.</span></div>
+      <div class="hh-down" aria-hidden="true"><svg width="16" height="24" viewBox="0 0 16 24"><path d="M8 0v20m-6-6 6 6 6-6" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+      <div class="hh-node dark"><small>Backend</small><b>Python · Flask REST API</b><span>Receives uploads and calls the AWS services.</span></div>
+      <div class="hh-down" aria-hidden="true"><svg width="16" height="24" viewBox="0 0 16 24"><path d="M8 0v20m-6-6 6 6 6-6" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+      <div class="hh-lane">
+        <div><h4>Echo path</h4><div class="hh-chain"><span>Amazon Textract</span><i aria-hidden="true">↓</i><span>NIGO checks</span><i aria-hidden="true">↓</i><span>Issues + confidence</span></div></div>
+        <div><h4>Bridge path</h4><div class="hh-chain"><span>Amazon Textract</span><i aria-hidden="true">↓</i><span>Bedrock · Claude 3 Sonnet</span><i aria-hidden="true">↓</i><span>Summary + Goal Cards</span></div></div>
+      </div>
+      <div class="hh-arch-row">
+        <div class="hh-node"><small>Storage</small><b>Amazon S3</b><span>Stores uploaded portfolio data.</span></div>
+        <div class="hh-node"><small>Extraction</small><b>Amazon Textract</b><span>Reads text and fields from PDFs and images.</span></div>
+        <div class="hh-node"><small>Generation</small><b>Amazon Bedrock</b><span>Claude 3 Sonnet writes the plain-language summary.</span></div>
+      </div>
+      <p class="hh-demo"><b>Demo mode.</b> The app also runs without AWS credentials. It parses PDFs locally and returns sample results, so it can be shown anywhere.</p>
+    </div>
+  </div>
+</section><section class="hh-result" aria-labelledby="result-h">
+  <div class="hh-result-in" data-v2rv>
+    <div style="display:grid;gap:18px;align-content:start">
+      <span class="v2-label">Results and recognition</span>
+      <h2 id="result-h">1st Place, <em>Most Impact Potential.</em></h2>
+      <p>LPL Financial 2026 University Hackathon. Our three-person team built and demoed Heritage Hub in 24 hours. The award recognized how relevant the problem was and the solution’s potential for real value.</p>
+    </div>
+    <div>
+      <ul>
+        <li>A working prototype, built and demoed in 24 hours</li>
+        <li>Two AI agents in one experience</li>
+        <li>Addresses paperwork friction and beneficiary understanding together</li>
+        <li>Designed around AWS services, with LPL’s environment and future scale in mind</li>
+        <li>First place for potential impact</li>
+      </ul>
+      <p class="hh-nots">This shows potential value, not measured results. Heritage Hub wasn’t launched to customers, and there is no data on savings, error reduction or adoption.</p>
+    </div>
+  </div>
+</section><section class="cs-sec" aria-labelledby="learn-h">
+  <div class="cs-step-h" style="margin-bottom:32px"><span class="v2-label">What I took away</span><h2 id="learn-h" style="font-size:clamp(34px,4.2vw,56px);line-height:1.02">Four things I’m keeping.</h2></div>
+  <div class="hh-learn" data-v2rv>
+    <div><b>Start with a real user problem.</b><p>Connecting a few AWS services wasn’t the hard part. Finding two real needs, and designing the AI around them, is what made Heritage Hub work.</p></div>
+    <div><b>What’s buildable shapes the product.</b><p>In 24 hours, every feature was a tradeoff between what we wanted to build and what we could actually demo. Getting there took a lot of collaboration and prioritizing.</p></div>
+    <div><b>Building made me a better PM.</b><p>Writing and debugging code with my teammates showed me where the dependencies were, and why clear requirements save engineers so much time.</p></div>
+    <div><b>Good financial products simplify.</b><p>Heritage Hub made me even more interested in products that take complicated information and make it useful and approachable.</p></div>
+  </div>
+</section><section class="cs-sec" aria-labelledby="links-h">
+  <div class="hh-links">
+    <div style="display:grid;gap:8px">
+      <h2 id="links-h" style="font-size:clamp(26px,2.6vw,34px)">Built by a team of three.</h2>
+      <p>Heritage Hub was developed collaboratively at the LPL Financial 2026 University Hackathon. The code lives in a teammate’s repository.</p>
+    </div>
+    <a class="hh-gh" href="https://github.com/prsavla/Finalized_LPL_HeritageHub" target="_blank" rel="noopener noreferrer"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>View Project on GitHub<span class="v2-mono" style="color:#C9D7DE">team repository ↗</span></a>
+  </div>
+</section></div></details><nav class="cs-next" aria-label="Next"><a href="ai.html"><span>Next</span><b>AI Product Lab →</b></a><a href="work.html"><span>Or</span><b>All work</b></a></nav></main>
+<footer class="v2-plain-foot" id="contact"><span>© 2026 Jaden Rones · <a href="mailto:jrones@ucsd.edu">jrones@ucsd.edu</a> · <a href="tel:+18582547704">858-254-7704</a> · <a href="https://github.com/jadenrones2-blip" rel="noopener noreferrer" target="_blank">GitHub ↗</a></span><nav aria-label="Footer"><a href="work.html">Work</a><a href="ai.html">AI Lab</a><a href="about.html">About</a></nav></footer>
+<script src="v2.js"></script>
+<script src="fx.js"></script>
+</body></html>

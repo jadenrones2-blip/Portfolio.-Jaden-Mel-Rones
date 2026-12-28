@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="Jaden Rones: a feed of marketing work for Valyrian Designs, Baton and Trust &amp; Will: on-camera videos, reels and launch posts." name="description"/><title>Marketing · Jaden Rones</title>
+<link href="v2.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&amp;family=Newsreader:wght@400&amp;display=swap" rel="stylesheet"/>
+<link href="fx.css" rel="stylesheet"/><link href="cover.css" rel="stylesheet"/>
+<style>
+.mf{max-width:1240px;margin:0 auto;padding:0 clamp(16px,3vw,40px)}
+.mf-head{padding:clamp(70px,9vw,120px) 0 clamp(36px,5vw,56px);display:grid;justify-items:center;text-align:center;gap:22px}
+.mf-sub{font:400 17px/1.5 var(--sans);color:#5B5B5F;max-width:560px}
+.mf-bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-bottom:18px}
+.mf-count{font:400 13px var(--sans);color:#76767A}
+.mf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(4px,.6vw,8px)}
+.mf-tile{all:unset;box-sizing:border-box;position:relative;aspect-ratio:1;overflow:hidden;border-radius:clamp(6px,1vw,14px);background:#F2F2F0;cursor:pointer;display:block}
+.mf-tile[hidden]{display:none}
+.mf-tile img,.mf-tile video{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:cover;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.mf-tile[data-zoom] video,.mf-tile[data-zoom] img{transform:scale(var(--z))}
+.mf-tile:hover img,.mf-tile:hover video{transform:scale(calc(var(--z,1) * 1.04))}
+.mf-tile:focus-visible{outline:2px solid #202020;outline-offset:3px}
+.mf-badge{position:absolute;top:10px;right:10px;width:28px;height:28px;border-radius:8px;display:grid;place-items:center;background:rgba(0,0,0,.35);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#fff;font-size:11px;z-index:1}
+.mf-over{position:absolute;inset:auto 0 0 0;padding:28px 14px 12px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.55));color:#fff;display:grid;gap:2px;opacity:0;transform:translateY(6px);transition:opacity .35s,transform .35s;z-index:1}
+.mf-tile:hover .mf-over,.mf-tile:focus-visible .mf-over{opacity:1;transform:none}
+.mf-over b{font:500 15px/1.25 var(--sans);letter-spacing:-.02em}
+.mf-over span{font:400 12px var(--sans);opacity:.85}
+.mf-text{display:grid;align-content:end;gap:8px;padding:clamp(14px,2vw,24px);background:linear-gradient(160deg,#F4F4F2,#E8E8E5)}
+.mf-text .v2-mono{color:#76767A;font-size:11px}
+.mf-text p{font:400 clamp(16px,1.9vw,26px)/1.2 'Newsreader',serif;letter-spacing:-.02em;color:#202020}
+.mf-text b{font:500 13px var(--sans);color:#202020}
+.mf-sub a{color:#202020;text-decoration:underline;text-underline-offset:3px}
+.mf-art{background:#fff;border:1px solid #E6E6E3}.mf-ig{background:#202020;border-color:#202020}.mf-ig p,.mf-ig b{color:#fff}.mf-ig .v2-mono{color:#A3A3A8}.mf-art p{font-size:clamp(15px,1.55vw,22px);line-height:1.2}
+.mf-text:hover p{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+@media(max-width:600px){.mf-over{display:none}}
+/* viewer */
+.mf-view{position:fixed;inset:0;z-index:80;background:rgba(250,250,249,.86);-webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);display:grid;place-items:center;padding:clamp(12px,3vw,40px)}
+.mf-view[hidden]{display:none}
+.mf-stage{display:grid;gap:22px;align-items:center;justify-items:center;max-width:1100px;width:100%}
+@media(min-width:900px){.mf-stage{grid-template-columns:auto minmax(0,340px)}}
+.mf-media{max-height:min(82vh,860px);display:grid;place-items:center}
+.mf-media img,.mf-media video{max-height:min(82vh,860px);max-width:min(92vw,760px);width:auto!important;height:auto!important;border-radius:18px;box-shadow:0 40px 90px -50px #0008;background:#000}
+.mf-cap{display:grid;gap:10px;align-content:center;max-width:340px}
+.mf-cap .cv-meta{font-size:13px}
+.mf-cap b{font:600 26px/1.1 var(--sans);letter-spacing:-.035em;color:#202020}
+.mf-cap p{font:400 15px/1.5 var(--sans);color:#5B5B5F}
+.mf-cap a{color:#202020;text-decoration:underline;text-underline-offset:3px}
+.mf-ctl{position:fixed;top:16px;right:16px;display:flex;gap:8px;z-index:81}
+.mf-nav{position:fixed;top:50%;transform:translateY(-50%);z-index:81}
+.mf-nav.prev{left:16px}.mf-nav.next{right:16px}
+.mf-view .cv-rbtn{background:rgba(255,255,255,.8)}
+@media(max-width:700px){.mf-nav{top:auto;bottom:16px;transform:none}}
+</style>
+<script>document.documentElement.classList.add('js')</script></head>
+<body class="v2 fx">
+<a class="v2-skip" href="#main">Skip to content</a>
+<header class="v2-nav"><a class="v2-name" href="index.html">Jaden Rones</a><nav aria-label="Primary"><a href="work.html">Work</a><a href="ai.html">AI Lab</a><a href="about.html">About</a><a class="nav-cv" href="assets/Jaden-Rones-Resume.pdf" target="_blank" rel="noopener">Résumé</a><a href="#contact">Contact</a></nav></header>
+<main id="main">
+<section class="mf mf-head" data-v2rv>
+  <h1 class="cv-two" style="font-size:clamp(34px,4.4vw,60px)!important"><span class="cv-serif">The work that gets people</span> <b>to care.</b></h1>
+  <p class="mf-sub">Videos I’ve made and hosted on camera for Valyrian Designs, Baton and Trust &amp; Will. Tap any piece to see it full size. Articles and Trust &amp; Will reels are on <a href="writing.html">Writing</a>.</p>
+</section>
+
+<section class="mf" aria-label="Marketing feed">
+  <div class="mf-bar">
+    <div class="cv-seg" role="group" aria-label="Filter by brand" data-mf-filter><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="valyrian" aria-pressed="false">Valyrian Designs</button><button type="button" data-f="baton" aria-pressed="false">Baton</button><button type="button" data-f="tw" aria-pressed="false">Trust &amp; Will</button></div>
+    <span class="mf-count" data-mf-count></span>
+  </div>
+  <div class="mf-grid" data-mf-grid>
+    <button type="button" class="mf-tile" data-brand="valyrian" data-zoom style="--z:1.75" data-kind="video" data-src="assets/valyrian/valyrian-reel.mp4" data-poster="assets/valyrian/valyrian-reel-poster.jpg" data-meta="Valyrian Designs · Instagram reel" data-title="What’s your best therapy?" data-text="A reel I made for Valyrian Designs: a question, a one-word answer, and a pair of our water walls beside a pool. Shown without its audio." data-link="valyrian.html#social" data-linktext="Valyrian marketing">
+      <video src="assets/valyrian/valyrian-reel.mp4" poster="assets/valyrian/valyrian-reel-poster.jpg" muted loop playsinline preload="metadata" data-inview aria-hidden="true"></video><span class="mf-badge" aria-hidden="true">▶</span><span class="mf-over"><b>What’s your best therapy?</b><span>Valyrian Designs · Reel</span></span></button>
+    <button type="button" class="mf-tile" data-brand="baton" data-kind="video" data-src="assets/baton/baton-pitch.mp4" data-poster="assets/baton/baton-pitch-poster.jpg" data-meta="Baton · Founder pitch" data-title="Our 60-second pitch" data-text="Baton’s pitch for Alix Earle and Shopify’s Start for Reale: the problem, why trust matters more than listings, and how Baton finds a trusted match. Turn the sound on to hear it." data-link="baton.html#brief" data-linktext="Baton product brief">
+      <video src="assets/baton/baton-pitch.mp4" poster="assets/baton/baton-pitch-poster.jpg" muted loop playsinline preload="metadata" data-inview aria-hidden="true"></video><span class="mf-badge" aria-hidden="true">▶</span><span class="mf-over"><b>Our 60-second pitch</b><span>Baton · Founder pitch</span></span></button>
+    <button type="button" class="mf-tile" data-brand="baton" data-kind="video" data-src="assets/baton/baton-summer.mp4" data-poster="assets/baton/baton-summer-poster.jpg" data-meta="Baton · Summer video" data-title="San Diego, summer ’27" data-text="Twenty seconds of San Diego at golden hour, then one ask for students heading out: leaving this summer? Comment BATON. No sound needed." data-link="baton.html#mk-h" data-linktext="Baton launch plan">
+      <video src="assets/baton/baton-summer.mp4" poster="assets/baton/baton-summer-poster.jpg" muted loop playsinline preload="metadata" data-inview aria-hidden="true"></video><span class="mf-badge" aria-hidden="true">▶</span><span class="mf-over"><b>San Diego, summer ’27</b><span>Baton · Summer video</span></span></button>
+    <button type="button" class="mf-tile" data-brand="valyrian" data-kind="video" data-src="assets/valyrian/valyrian-reflection.mp4" data-poster="assets/valyrian/valyrian-reflection-poster.jpg" data-meta="Valyrian Designs · On-camera product reel" data-title="Our 36-inch reflection pool" data-text="I host this one on camera: why a reflection pool stands out. It reflects the space around it and adds depth without adding noise. Turn the sound on to hear it." data-link="valyrian.html#social" data-linktext="Valyrian marketing">
+      <video src="assets/valyrian/valyrian-reflection.mp4" poster="assets/valyrian/valyrian-reflection-poster.jpg" muted loop playsinline preload="metadata" data-inview aria-hidden="true"></video><span class="mf-badge" aria-hidden="true">▶</span><span class="mf-over"><b>Our 36-inch reflection pool</b><span>Valyrian Designs · On camera</span></span></button>
+    <button type="button" class="mf-tile" data-brand="valyrian" data-kind="video" data-src="assets/valyrian/valyrian-rain-curtain.mp4" data-poster="assets/valyrian/valyrian-rain-curtain-poster.jpg" data-meta="Valyrian Designs · On-camera product reel" data-title="Our best-selling rain curtain fountain" data-text="On camera for our best-selling fountain: how precisely the water falls, and how it was designed to fit the space. “Most people just add features. We designed for how a space actually feels.” Turn the sound on to hear it." data-link="valyrian.html#social" data-linktext="Valyrian marketing">
+      <video src="assets/valyrian/valyrian-rain-curtain.mp4" poster="assets/valyrian/valyrian-rain-curtain-poster.jpg" muted loop playsinline preload="metadata" data-inview aria-hidden="true"></video><span class="mf-badge" aria-hidden="true">▶</span><span class="mf-over"><b>Our best-selling rain curtain fountain</b><span>Valyrian Designs · On camera</span></span></button>
+    <button type="button" class="mf-tile" data-brand="valyrian" data-kind="video" data-src="assets/valyrian/valyrian-founder.mp4" data-poster="assets/valyrian/valyrian-founder-poster.jpg" data-meta="Valyrian Designs · On-camera founder story" data-title="Building it with my dad" data-text="Most people my age are still figuring out what comes next. This reel is about building Valyrian Designs with my dad: we clash, we disagree, we figure it out. “Experience plus fresh perspective is a cheat code.” Turn the sound on to hear it." data-link="valyrian.html#social" data-linktext="Valyrian marketing">
+      <video src="assets/valyrian/valyrian-founder.mp4" poster="assets/valyrian/valyrian-founder-poster.jpg" muted loop playsinline preload="metadata" data-inview aria-hidden="true"></video><span class="mf-badge" aria-hidden="true">▶</span><span class="mf-over"><b>Building it with my dad</b><span>Valyrian Designs · On camera</span></span></button>
+    <button type="button" class="mf-tile" data-brand="tw" data-kind="video" data-src="assets/trustwill/tw-living-will.mp4" data-poster="assets/trustwill/tw-living-will-poster.jpg" data-meta="Trust &amp; Will · Paid social ad" data-title="When your kid turns 18" data-text="At 18 you lose the automatic right to make your child’s medical decisions. A 30-second ad I host on camera: the problem in the first line, the two documents that fix it, then the call to action. Turn the sound on to hear it." data-link="trust-will.html" data-linktext="Trust &amp; Will case study">
+      <video src="assets/trustwill/tw-living-will.mp4" poster="assets/trustwill/tw-living-will-poster.jpg" muted loop playsinline preload="metadata" data-inview aria-hidden="true"></video><span class="mf-badge" aria-hidden="true">▶</span><span class="mf-over"><b>When your kid turns 18</b><span>Trust &amp; Will · Ad</span></span></button>
+  </div>
+</section>
+
+<div class="mf-view" data-mf-view hidden role="dialog" aria-modal="true" aria-label="Marketing piece">
+  <div class="mf-ctl"><button type="button" class="cv-rbtn" data-mf-close aria-label="Close">✕</button></div>
+  <button type="button" class="cv-rbtn mf-nav prev" data-mf-step="-1" aria-label="Previous piece">←</button>
+  <button type="button" class="cv-rbtn mf-nav next" data-mf-step="1" aria-label="Next piece">→</button>
+  <div class="mf-stage"><div class="mf-media" data-mf-media></div><div class="mf-cap"><span class="cv-meta" data-mf-meta></span><b data-mf-title></b><p data-mf-text></p><a data-mf-link href="#"></a></div></div>
+</div>
+</main>
+
+<footer class="cv-close" id="contact">
+  <div class="cv-center" data-v2rv>
+    <h2 class="cv-two"><span class="cv-serif">Need content that makes people stop scrolling?</span> <b>Let’s talk.</b></h2>
+    <div class="cv-acts"><a class="cv-btn cv-dark" href="mailto:jrones@ucsd.edu">Email me</a><a class="cv-btn" href="https://www.linkedin.com/in/jadenrones/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div>
+  </div>
+  <div class="cv-foot"><span>© 2026 Jaden Rones · San Diego</span><nav aria-label="Footer"><a href="work.html">Work</a><a href="marketing.html">Marketing</a><a href="writing.html">Writing</a><a href="ai.html">AI Lab</a><a href="about.html">About</a></nav></div>
+</footer>
+<script>
+(function(){
+  var grid=document.querySelector('[data-mf-grid]'),tiles=[].slice.call(grid.children),btns=[].slice.call(document.querySelectorAll('[data-mf-filter] [data-f]')),count=document.querySelector('[data-mf-count]');
+  function filt(f){btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.f===f?'true':'false')});var n=0;tiles.forEach(function(t){var on=f==='all'||t.dataset.brand===f;t.hidden=!on;if(on)n++});count.textContent=n+(n===1?' piece':' pieces');}
+  btns.forEach(function(b){b.addEventListener('click',function(){filt(b.dataset.f)})});filt('all');
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.play().catch(function(){});else e.target.pause()})},{threshold:.3});[].forEach.call(grid.querySelectorAll('video'),function(v){io.observe(v)});}
+  var view=document.querySelector('[data-mf-view]'),media=view.querySelector('[data-mf-media]'),cur=-1,last=null;
+  function items(){return tiles.filter(function(t){return !t.hidden&&t.tagName==='BUTTON'})}
+  function show(i){var L=items();if(!L.length)return;cur=(i+L.length)%L.length;var t=L[cur];media.innerHTML='';var el;
+    if(t.dataset.kind==='video'){el=document.createElement('video');el.src=t.dataset.src;el.poster=t.dataset.poster;el.muted=true;el.loop=true;el.playsInline=true;el.controls=true;el.setAttribute('playsinline','');if(!reduce)el.autoplay=true}
+    else{el=document.createElement('img');el.src=t.dataset.src;el.alt=t.dataset.title}
+    media.appendChild(el);view.querySelector('[data-mf-meta]').textContent=t.dataset.meta;view.querySelector('[data-mf-title]').textContent=t.dataset.title;view.querySelector('[data-mf-text]').textContent=t.dataset.text;var a=view.querySelector('[data-mf-link]');a.href=t.dataset.link;a.textContent=t.dataset.linktext+' →';}
+  function open(t){last=t;show(items().indexOf(t));view.hidden=false;document.body.style.overflow='hidden';view.querySelector('[data-mf-close]').focus()}
+  function close(){view.hidden=true;media.innerHTML='';document.body.style.overflow='';if(last)last.focus()}
+  tiles.forEach(function(t){if(t.tagName==='BUTTON')t.addEventListener('click',function(){open(t)})});
+  view.querySelector('[data-mf-close]').addEventListener('click',close);
+  [].forEach.call(view.querySelectorAll('[data-mf-step]'),function(b){b.addEventListener('click',function(){show(cur+parseInt(b.dataset.mfStep,10))})});
+  view.addEventListener('click',function(e){if(e.target===view)close()});
+  document.addEventListener('keydown',function(e){if(view.hidden)return;if(e.key==='Escape')close();else if(e.key==='ArrowRight')show(cur+1);else if(e.key==='ArrowLeft')show(cur-1)});
+})();
+</script>
+<script src="v2.js"></script><script src="fx.js"></script>
+</body></html>
