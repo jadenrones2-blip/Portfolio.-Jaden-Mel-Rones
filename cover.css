@@ -367,3 +367,4 @@ body.fx.fx h1 em,body.fx.fx h2 em,body.fx.fx h3 em{font-family:'Newsreader','Tim
 .fx .cv-think-lead.tf-ready{max-width:820px;font-size:clamp(20px,2.3vw,30px);line-height:1.42;letter-spacing:-.02em;color:#111}
 .tf-ready .tf{color:#CFCFD2;transition:color .35s ease}
 .tf-ready .tf.on{color:#111}
+.cv-hero-vid{object-position:50% 50%!important;background:#2a6f7a}
