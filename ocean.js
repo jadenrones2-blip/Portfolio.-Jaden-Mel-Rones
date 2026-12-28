@@ -17,20 +17,29 @@
     var fs = [
       'precision mediump float;',
       'varying vec2 v;uniform sampler2D tex;uniform float t;uniform vec2 scale;uniform vec2 off;uniform float hz;',
+      'float water(vec4 c,float y){return smoothstep(.004,.03,y-hz)*smoothstep(4.,22.,(c.b-c.r)*255.);}',
+      'float foam(vec4 c,float y){float m=min(c.r,min(c.g,c.b));return smoothstep(.004,.03,y-hz)*smoothstep(.62,.82,m)*(1.-smoothstep(.12,.25,max(c.r,max(c.g,c.b))-m));}',
       'void main(){',
       '  vec2 uv=v*scale+off;',
       '  vec4 base=texture2D(tex,uv);',
       '  float d=clamp((uv.y-hz)/(1.-hz),0.,1.);',
-      '  float water=smoothstep(.004,.03,uv.y-hz)*smoothstep(4.,22.,(base.b-base.r)*255.);',
+      '  float wm=water(base,uv.y), fm=foam(base,uv.y);',
+      '  float z=log(d*6.+.15);',            /* perspective depth: rows near horizon are far away */
+      '  float ph=z*7.-t*1.25+sin(uv.x*3.+t*.2)*.6;', /* swells rolling toward the viewer */
+      '  float sw=sin(ph);',
       '  float f=1./(d+.2);',
       '  float w1=sin(uv.y*f*38.-t*1.1+sin(uv.x*9.+t*.35)*1.4);',
       '  float w2=sin(uv.y*f*61.+uv.x*14.-t*1.7);',
-      '  float w3=sin(uv.x*f*5.+t*.6+uv.y*30.);',
-      '  float amp=(.0004+.0045*d)*water;',
-      '  vec2 o=vec2((w3*.6+w2*.25)*amp*.9,(w1*.7+w2*.3)*amp);',
-      '  vec4 c=texture2D(tex,uv+o);',
-      '  float glint=max(0.,w1*w2)*water*(.03+.05*d);',
-      '  gl_FragColor=vec4(c.rgb+glint*vec3(1.,.95,.85),1.);',
+      '  float amp=(.0005+.006*d);',
+      '  vec2 o=vec2(w2*.35*amp, (sw*1.6+w1*.6)*amp);',
+      '  float surge=.5+.5*sin(t*.9+uv.x*2.5);',          /* foam surges forward and pulls back */
+      '  o+=vec2(sin(t*.7+uv.y*40.)*.004, -surge*.008)*fm*(.4+d);',
+      '  float m=max(wm,fm);',
+      '  vec4 c=texture2D(tex,uv+o*m);',
+      '  float crest=smoothstep(.55,1.,sw)*wm*(.06+.10*d);',   /* light catching each swell */
+      '  float glint=max(0.,w1*w2)*wm*(.03+.05*d);',
+      '  float fz=foam(c,uv.y)*(.08+.14*surge);',             /* foam brightens as it crashes */
+      '  gl_FragColor=vec4(c.rgb+(crest+glint)*vec3(1.,.96,.88)+fz,1.);',
       '}'
     ].join('\n');
 
