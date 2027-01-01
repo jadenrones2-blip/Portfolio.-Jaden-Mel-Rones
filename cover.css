@@ -368,3 +368,15 @@ body.fx.fx h1 em,body.fx.fx h2 em,body.fx.fx h3 em{font-family:'Newsreader','Tim
 .tf-ready .tf{color:#CFCFD2;transition:color .35s ease}
 .tf-ready .tf.on{color:#111}
 .cv-hero-vid{object-position:50% 50%!important;background:#2a6f7a}
+
+/* --- polish pass: one heading style, calmer homepage --- */
+.fx .cv-two .cv-serif{font-family:var(--sans);font-weight:600;letter-spacing:-.035em;color:#9A9A9E}
+body.fx.fx.fx.fx h2.cv-two,body.fx.fx.fx.fx .cv-two{font-weight:600!important;letter-spacing:-.035em!important}
+.fx .cv-two b{display:inline;font-weight:600}
+body.fx.fx .cs-hero h1 em,body.fx.fx .pageintro h1 em,body.fx.fx h2 em,body.fx.fx .bt-hero h1 em,body.fx.fx .bt-demo-side h3 em{font-family:inherit!important;font-weight:inherit!important;font-style:normal!important;letter-spacing:inherit!important;color:#9A9A9E!important}
+.cv-marquee{-webkit-mask-image:none;mask-image:none;overflow:visible}
+.cv-track{animation:none!important;width:auto;flex-wrap:wrap;justify-content:center;gap:14px clamp(28px,4vw,56px);padding:0 20px}
+.cv-track span,.cv-track span:nth-child(3n+2){font:500 clamp(18px,1.8vw,24px)/1.2 var(--sans)!important;letter-spacing:-.03em!important;color:#A3A3A6}
+.cv-track span[aria-hidden="true"]{display:none}
+.fx .cv-more a{border-radius:var(--cv-r)}
+.fx .cv-on-img .cv-serif{color:rgba(255,255,255,.82);font-weight:400}.fx .cv-on-img b{color:#fff}

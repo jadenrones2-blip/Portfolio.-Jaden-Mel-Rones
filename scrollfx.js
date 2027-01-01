@@ -38,25 +38,4 @@
     document.querySelectorAll('.wr-ready').forEach(function (h) { h.classList.add('wr-in'); });
   }
 
-  /* 2. Text fill: words darken one by one as the paragraph moves up the screen */
-  var lead = document.querySelector('.cv-think-lead');
-  if (!lead) return;
-  var tw = wrapWords(lead, 'tf');
-  lead.classList.add('tf-ready');
-  var last = -1, ticking = false;
-  function update() {
-    ticking = false;
-    var r = lead.getBoundingClientRect(), vh = window.innerHeight;
-    var start = vh * 0.88, end = vh * 0.38;                       // fill runs while the top moves from 88% to 38% of the screen
-    var p = (start - r.top) / (start - end + r.height * 0.5);
-    p = Math.max(0, Math.min(1, p));
-    var k = Math.round(p * tw.length);
-    if (k === last) return;
-    for (var i = 0; i < tw.length; i++) tw[i].classList.toggle('on', i < k);
-    last = k;
-  }
-  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll);
-  update();
 })();
